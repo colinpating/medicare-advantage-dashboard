@@ -1,384 +1,384 @@
 {
   "E3014": {
-    "enrollment": 92063,
+    "enrollment": 92088,
     "parent_org": "Commonwealth of PA Pub Schools Retirement System",
     "organization": "Commonwealth of PA Pub Schools Retirement System",
     "plan_type": "Other",
     "is_group": true
   },
   "H0016": {
-    "enrollment": 18,
+    "enrollment": 19,
     "parent_org": "LIFE COORDINATED COMMONWEALTH PACE, Inc",
     "organization": "LIFE COORDINATED COMMONWEALTH PACE, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0028": {
-    "enrollment": 336461,
+    "enrollment": 333566,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0029": {
-    "enrollment": 32185,
+    "enrollment": 31865,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0034": {
-    "enrollment": 1828,
+    "enrollment": 1933,
     "parent_org": "Hamaspik of Rockland County, Inc.",
     "organization": "Hamaspik of Rockland County, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0062": {
-    "enrollment": 9407,
+    "enrollment": 9344,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0074": {
-    "enrollment": 1351,
+    "enrollment": 1293,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0104": {
-    "enrollment": 113300,
+    "enrollment": 113452,
     "parent_org": "BlueCross BlueShield of Alabama",
     "organization": "BlueCross BlueShield of Alabama",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0105": {
-    "enrollment": 89,
+    "enrollment": 91,
     "parent_org": "Orangeburg Senior Helping Center, LLC",
     "organization": "Orangeburg Senior Helping Center, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0107": {
-    "enrollment": 92594,
+    "enrollment": 92790,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0111": {
-    "enrollment": 5177,
+    "enrollment": 5184,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0112": {
-    "enrollment": 979,
+    "enrollment": 1002,
     "parent_org": "Morse Life Home Care, Inc.",
     "organization": "Morse Life Home Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0154": {
-    "enrollment": 52206,
+    "enrollment": 52078,
     "parent_org": "Triton Health Systems, L.L.C.",
     "organization": "Triton Health Systems, L.L.C.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0169": {
-    "enrollment": 102120,
+    "enrollment": 101565,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0174": {
-    "enrollment": 56347,
+    "enrollment": 55097,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0216": {
-    "enrollment": 440,
+    "enrollment": 430,
     "parent_org": "Immanuel",
     "organization": "Immanuel",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0235": {
-    "enrollment": 151,
+    "enrollment": 155,
     "parent_org": "Aging & In-Home Services of Northeast Indiana, Inc",
     "organization": "Aging & In-Home Services of Northeast Indiana, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0251": {
-    "enrollment": 77298,
+    "enrollment": 76988,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0270": {
-    "enrollment": 686,
+    "enrollment": 674,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0292": {
-    "enrollment": 11022,
+    "enrollment": 10969,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0294": {
-    "enrollment": 69741,
+    "enrollment": 69112,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0302": {
-    "enrollment": 43201,
+    "enrollment": 40090,
     "parent_org": "Blue Cross Blue Shield of Arizona",
     "organization": "Blue Cross Blue Shield of Arizona",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0321": {
-    "enrollment": 70788,
+    "enrollment": 70448,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0332": {
-    "enrollment": 52757,
+    "enrollment": 52854,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0342": {
-    "enrollment": 12055,
+    "enrollment": 12035,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0351": {
-    "enrollment": 24202,
+    "enrollment": 24069,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0354": {
-    "enrollment": 74388,
+    "enrollment": 75042,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0363": {
-    "enrollment": 376,
+    "enrollment": 388,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0390": {
-    "enrollment": 232,
+    "enrollment": 233,
     "parent_org": "PACE of Southwest Michigan, Inc.",
     "organization": "PACE of Southwest Michigan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0413": {
-    "enrollment": 645,
+    "enrollment": 637,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0421": {
-    "enrollment": 5354,
+    "enrollment": 5261,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0423": {
-    "enrollment": 13056,
+    "enrollment": 13225,
     "parent_org": "New York City Health and Hospitals Corporation",
     "organization": "New York City Health and Hospitals Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0424": {
-    "enrollment": 92,
+    "enrollment": 121,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0432": {
-    "enrollment": 55880,
+    "enrollment": 55187,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0439": {
-    "enrollment": 28990,
+    "enrollment": 29498,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0440": {
-    "enrollment": 36,
+    "enrollment": 39,
     "parent_org": "Empath Health, Inc.",
     "organization": "Empath Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0473": {
-    "enrollment": 15992,
+    "enrollment": 16092,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0477": {
-    "enrollment": 588,
+    "enrollment": 592,
     "parent_org": "Serenity Care, Inc.",
     "organization": "Serenity Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0504": {
-    "enrollment": 55752,
+    "enrollment": 55448,
     "parent_org": "California Physicians' Service",
     "organization": "California Physicians' Service",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0523": {
-    "enrollment": 11671,
+    "enrollment": 11444,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0524": {
-    "enrollment": 1366641,
+    "enrollment": 1369553,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0542": {
-    "enrollment": 3488,
+    "enrollment": 3511,
     "parent_org": "Altamed Health Services Corporation",
     "organization": "Altamed Health Services Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0543": {
-    "enrollment": 254124,
+    "enrollment": 252882,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0544": {
-    "enrollment": 50825,
+    "enrollment": 49908,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0562": {
-    "enrollment": 24974,
+    "enrollment": 24662,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0571": {
-    "enrollment": 5773,
+    "enrollment": 5763,
     "parent_org": "Chinese Hospital Association",
     "organization": "Chinese Hospital Association",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0609": {
-    "enrollment": 748571,
+    "enrollment": 748545,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0613": {
-    "enrollment": 2939,
+    "enrollment": 2938,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0624": {
-    "enrollment": 32290,
+    "enrollment": 32426,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0628": {
-    "enrollment": 125556,
+    "enrollment": 127723,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0629": {
-    "enrollment": 35717,
+    "enrollment": 35710,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0630": {
-    "enrollment": 112950,
+    "enrollment": 113058,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0672": {
-    "enrollment": 24599,
+    "enrollment": 24964,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0710": {
-    "enrollment": 45185,
+    "enrollment": 45092,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0712": {
-    "enrollment": 7375,
+    "enrollment": 7266,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
@@ -399,294 +399,294 @@
     "is_group": false
   },
   "H0738": {
-    "enrollment": 1222,
+    "enrollment": 1182,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0755": {
-    "enrollment": 92064,
+    "enrollment": 92719,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0764": {
-    "enrollment": 1255,
+    "enrollment": 1413,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0777": {
-    "enrollment": 348,
+    "enrollment": 366,
     "parent_org": "Mass General Brigham Incorporated",
     "organization": "Mass General Brigham Incorporated",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0783": {
-    "enrollment": 512,
+    "enrollment": 509,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0809": {
-    "enrollment": 191,
+    "enrollment": 195,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0816": {
-    "enrollment": 34,
+    "enrollment": 37,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0819": {
-    "enrollment": 339,
+    "enrollment": 338,
     "parent_org": "Senior LIFE York, Inc.",
     "organization": "Senior LIFE York, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0839": {
-    "enrollment": 150,
+    "enrollment": 146,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0870": {
-    "enrollment": 62,
+    "enrollment": 66,
     "parent_org": "Blue Ridge Hospice, Inc.",
     "organization": "Blue Ridge Hospice, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0885": {
-    "enrollment": 48503,
+    "enrollment": 48552,
     "parent_org": "Horizon Mutual Holdings, Inc",
     "organization": "Horizon Mutual Holdings, Inc",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0907": {
-    "enrollment": 3820,
+    "enrollment": 3802,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0908": {
-    "enrollment": 8463,
+    "enrollment": 8232,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0913": {
-    "enrollment": 13451,
+    "enrollment": 13196,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0934": {
-    "enrollment": 835,
+    "enrollment": 863,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0963": {
-    "enrollment": 16970,
+    "enrollment": 17215,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0976": {
-    "enrollment": 26900,
+    "enrollment": 27120,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H0978": {
-    "enrollment": 5226,
+    "enrollment": 5394,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": true
   },
   "H0982": {
-    "enrollment": 20174,
+    "enrollment": 20493,
     "parent_org": "Athena Healthcare Holdings, LLC",
     "organization": "Athena Healthcare Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1019": {
-    "enrollment": 168511,
+    "enrollment": 169833,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1032": {
-    "enrollment": 50312,
+    "enrollment": 50369,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1035": {
-    "enrollment": 47839,
+    "enrollment": 47229,
     "parent_org": "Guidewell Mutual Holding Corporation",
     "organization": "Guidewell Mutual Holding Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1036": {
-    "enrollment": 824497,
+    "enrollment": 836218,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1043": {
-    "enrollment": 1111,
+    "enrollment": 1136,
     "parent_org": "Miami Jewish Health Systems, Inc.",
     "organization": "Miami Jewish Health Systems, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1045": {
-    "enrollment": 391610,
+    "enrollment": 391674,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1099": {
-    "enrollment": 36754,
+    "enrollment": 36878,
     "parent_org": "Health First Shared Services, Inc.",
     "organization": "Health First Shared Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1109": {
-    "enrollment": 1524,
+    "enrollment": 1566,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1112": {
-    "enrollment": 25448,
+    "enrollment": 24936,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1119": {
-    "enrollment": 2240,
+    "enrollment": 2254,
     "parent_org": "The Schroer Group, Inc.",
     "organization": "The Schroer Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1170": {
-    "enrollment": 41382,
+    "enrollment": 41546,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1181": {
-    "enrollment": 1229,
+    "enrollment": 1240,
     "parent_org": "Network Health, Inc.",
     "organization": "Network Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1188": {
-    "enrollment": 41,
+    "enrollment": 67,
     "parent_org": "One Senior Care, Inc.",
     "organization": "One Senior Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1189": {
-    "enrollment": 8704,
+    "enrollment": 8714,
     "parent_org": "CHRISTUS Health",
     "organization": "CHRISTUS Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1206": {
-    "enrollment": 3589,
+    "enrollment": 3823,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1212": {
-    "enrollment": 230,
+    "enrollment": 289,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1215": {
-    "enrollment": 2691,
+    "enrollment": 2600,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1219": {
-    "enrollment": 100,
+    "enrollment": 108,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1224": {
-    "enrollment": 30993,
+    "enrollment": 30814,
     "parent_org": "Local Initiative Health Authority for LA County",
     "organization": "Local Initiative Health Authority for LA County",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1225": {
-    "enrollment": 7624,
+    "enrollment": 7617,
     "parent_org": "Johns Hopkins Healthcare LLC",
     "organization": "Johns Hopkins Healthcare LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1228": {
-    "enrollment": 378,
+    "enrollment": 376,
     "parent_org": "Golden Valley Health Centers",
     "organization": "Golden Valley Health Centers",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1230": {
-    "enrollment": 35525,
+    "enrollment": 35615,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1234": {
-    "enrollment": 193,
+    "enrollment": 190,
     "parent_org": "Capital Healthcare, INC.",
     "organization": "Capital Healthcare, INC.",
     "plan_type": "HMO",
@@ -700,98 +700,98 @@
     "is_group": false
   },
   "H1248": {
-    "enrollment": 20437,
+    "enrollment": 20607,
     "parent_org": "Louisiana Health Service & Indemnity Company",
     "organization": "Louisiana Health Service & Indemnity Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1278": {
-    "enrollment": 137696,
+    "enrollment": 136858,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1280": {
-    "enrollment": 1381,
+    "enrollment": 1458,
     "parent_org": "Eternal Health of Delaware, Inc.",
     "organization": "Eternal Health of Delaware, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1285": {
-    "enrollment": 39033,
+    "enrollment": 39042,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1290": {
-    "enrollment": 46905,
+    "enrollment": 48410,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1302": {
-    "enrollment": 3757,
+    "enrollment": 3752,
     "parent_org": "Gemstone Holdings, Inc.",
     "organization": "Gemstone Holdings, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1304": {
-    "enrollment": 729,
+    "enrollment": 730,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1310": {
-    "enrollment": 668,
+    "enrollment": 666,
     "parent_org": "Comprehensive Senior Care Corporation",
     "organization": "Comprehensive Senior Care Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1312": {
-    "enrollment": 77,
+    "enrollment": 79,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1339": {
-    "enrollment": 609,
+    "enrollment": 602,
     "parent_org": "Johns Hopkins Healthcare LLC",
     "organization": "Johns Hopkins Healthcare LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1347": {
-    "enrollment": 4710,
+    "enrollment": 4665,
     "parent_org": "BlueCross BlueShield of Alabama",
     "organization": "BlueCross BlueShield of Alabama",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1350": {
-    "enrollment": 32433,
+    "enrollment": 32366,
     "parent_org": "Gemstone Holdings, Inc.",
     "organization": "Gemstone Holdings, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1357": {
-    "enrollment": 132,
+    "enrollment": 133,
     "parent_org": "EveryAge",
     "organization": "EveryAge",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1360": {
-    "enrollment": 2511,
+    "enrollment": 2434,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -805,70 +805,70 @@
     "is_group": true
   },
   "H1372": {
-    "enrollment": 893,
+    "enrollment": 905,
     "parent_org": "Marquis Companies I, Inc.",
     "organization": "Marquis Companies I, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1395": {
-    "enrollment": 2252,
+    "enrollment": 2215,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1396": {
-    "enrollment": 22787,
+    "enrollment": 23820,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1416": {
-    "enrollment": 55984,
+    "enrollment": 55382,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1423": {
-    "enrollment": 3879,
+    "enrollment": 3872,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1468": {
-    "enrollment": 135343,
+    "enrollment": 136167,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1486": {
-    "enrollment": 26757,
+    "enrollment": 26643,
     "parent_org": "CareSource",
     "organization": "CareSource",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1500": {
-    "enrollment": 134,
+    "enrollment": 133,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1518": {
-    "enrollment": 240,
+    "enrollment": 239,
     "parent_org": "Catholic Health System, Inc.",
     "organization": "Catholic Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1526": {
-    "enrollment": 1845,
+    "enrollment": 2101,
     "parent_org": "Gold Kidney Health Plan",
     "organization": "Gold Kidney Health Plan",
     "plan_type": "HMO",
@@ -882,147 +882,147 @@
     "is_group": false
   },
   "H1537": {
-    "enrollment": 12873,
+    "enrollment": 12887,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1544": {
-    "enrollment": 599,
+    "enrollment": 620,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1587": {
-    "enrollment": 2545,
+    "enrollment": 2616,
     "parent_org": "Select Founders, LLC",
     "organization": "Select Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1607": {
-    "enrollment": 8252,
+    "enrollment": 8113,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1608": {
-    "enrollment": 115875,
+    "enrollment": 115653,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1609": {
-    "enrollment": 119587,
+    "enrollment": 119775,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1610": {
-    "enrollment": 11678,
+    "enrollment": 11459,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1611": {
-    "enrollment": 314,
+    "enrollment": 345,
     "parent_org": "Mass General Brigham Incorporated",
     "organization": "Mass General Brigham Incorporated",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1619": {
-    "enrollment": 3938,
+    "enrollment": 3980,
     "parent_org": "Thomas Jefferson University",
     "organization": "Thomas Jefferson University",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1622": {
-    "enrollment": 206,
+    "enrollment": 209,
     "parent_org": "North East Medical Services",
     "organization": "North East Medical Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1644": {
-    "enrollment": 853,
+    "enrollment": 837,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1651": {
-    "enrollment": 14905,
+    "enrollment": 14920,
     "parent_org": "Medical Associates Clinic, P.C.",
     "organization": "Medical Associates Clinic, P.C.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1659": {
-    "enrollment": 2355,
+    "enrollment": 2384,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1664": {
-    "enrollment": 3946,
+    "enrollment": 3817,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1666": {
-    "enrollment": 15334,
+    "enrollment": 15414,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1671": {
-    "enrollment": 296,
+    "enrollment": 353,
     "parent_org": "IMPERIAL COUNTY LOCAL HEALTH AUTHORITY",
     "organization": "IMPERIAL COUNTY LOCAL HEALTH AUTHORITY",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1692": {
-    "enrollment": 21469,
+    "enrollment": 21578,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1693": {
-    "enrollment": 324,
+    "enrollment": 317,
     "parent_org": "Family Health Centers of San Diego",
     "organization": "Family Health Centers of San Diego",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1714": {
-    "enrollment": 275,
+    "enrollment": 274,
     "parent_org": "Ascension Health Alliance",
     "organization": "Ascension Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1722": {
-    "enrollment": 1942,
+    "enrollment": 1920,
     "parent_org": "Healthfirst, Inc.",
     "organization": "Healthfirst, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1742": {
-    "enrollment": 68,
+    "enrollment": 73,
     "parent_org": "Ascension Health Alliance",
     "organization": "Ascension Health Alliance",
     "plan_type": "HMO",
@@ -1036,91 +1036,91 @@
     "is_group": false
   },
   "H1787": {
-    "enrollment": 301,
+    "enrollment": 307,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1799": {
-    "enrollment": 1542,
+    "enrollment": 1656,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1822": {
-    "enrollment": 9315,
+    "enrollment": 9775,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1846": {
-    "enrollment": 5574,
+    "enrollment": 5570,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1862": {
-    "enrollment": 13507,
+    "enrollment": 13143,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1889": {
-    "enrollment": 266944,
+    "enrollment": 265281,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1894": {
-    "enrollment": 2147,
+    "enrollment": 2202,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1904": {
-    "enrollment": 135,
+    "enrollment": 140,
     "parent_org": "Catholic Charities Archdiocese of New Orleans",
     "organization": "Catholic Charities Archdiocese of New Orleans",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1914": {
-    "enrollment": 10794,
+    "enrollment": 10443,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1917": {
-    "enrollment": 558,
+    "enrollment": 588,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1947": {
-    "enrollment": 2668,
+    "enrollment": 2788,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1951": {
-    "enrollment": 191056,
+    "enrollment": 192842,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1961": {
-    "enrollment": 151109,
+    "enrollment": 151312,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -1134,35 +1134,35 @@
     "is_group": true
   },
   "H1980": {
-    "enrollment": 63,
+    "enrollment": 68,
     "parent_org": "Hospice of the Bluegrass, Inc.",
     "organization": "Hospice of the Bluegrass, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1993": {
-    "enrollment": 45929,
+    "enrollment": 47745,
     "parent_org": "Astiva Health Holdings Incorporated",
     "organization": "Astiva Health Holdings Incorporated",
     "plan_type": "HMO",
     "is_group": false
   },
   "H1994": {
-    "enrollment": 65621,
+    "enrollment": 65766,
     "parent_org": "Intermountain Health Care, Inc.",
     "organization": "Intermountain Health Care, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H1997": {
-    "enrollment": 475,
+    "enrollment": 474,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2001": {
-    "enrollment": 2196477,
+    "enrollment": 2194287,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -1176,42 +1176,42 @@
     "is_group": true
   },
   "H2032": {
-    "enrollment": 8652,
+    "enrollment": 8850,
     "parent_org": "Baylor Scott & White Health",
     "organization": "Baylor Scott & White Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2034": {
-    "enrollment": 264,
+    "enrollment": 265,
     "parent_org": "Community Care, Inc.",
     "organization": "Community Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2035": {
-    "enrollment": 211,
+    "enrollment": 227,
     "parent_org": "Alameda Alliance for Health",
     "organization": "Alameda Alliance for Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2041": {
-    "enrollment": 24846,
+    "enrollment": 25186,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2056": {
-    "enrollment": 7476,
+    "enrollment": 7951,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2064": {
-    "enrollment": 375,
+    "enrollment": 367,
     "parent_org": "Risant Health, Inc.",
     "organization": "Risant Health, Inc.",
     "plan_type": "HMO",
@@ -1225,28 +1225,28 @@
     "is_group": false
   },
   "H2108": {
-    "enrollment": 12913,
+    "enrollment": 12977,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2109": {
-    "enrollment": 133,
+    "enrollment": 135,
     "parent_org": "The Johns Hopkins Health System Corporation",
     "organization": "The Johns Hopkins Health System Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2117": {
-    "enrollment": 5116,
+    "enrollment": 4978,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2126": {
-    "enrollment": 0,
+    "enrollment": 17,
     "parent_org": "NEIGHBORHOOD HEALTH PLAN OF RHODE ISLAND",
     "organization": "NEIGHBORHOOD HEALTH PLAN OF RHODE ISLAND",
     "plan_type": "HMO",
@@ -1260,371 +1260,371 @@
     "is_group": true
   },
   "H2168": {
-    "enrollment": 10463,
+    "enrollment": 10691,
     "parent_org": "Village Care of New York, Inc.",
     "organization": "Village Care of New York, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2172": {
-    "enrollment": 114016,
+    "enrollment": 114586,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2174": {
-    "enrollment": 4173,
+    "enrollment": 4307,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2185": {
-    "enrollment": 197,
+    "enrollment": 194,
     "parent_org": "Curana Health Holdings, LLC",
     "organization": "Curana Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2218": {
-    "enrollment": 521,
+    "enrollment": 522,
     "parent_org": "Harbor Health Services, Inc.",
     "organization": "Harbor Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2219": {
-    "enrollment": 1412,
+    "enrollment": 1409,
     "parent_org": "Fallon Community Health Plan, Inc.",
     "organization": "Fallon Community Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2220": {
-    "enrollment": 279,
+    "enrollment": 275,
     "parent_org": "Uphams Corner Health Committee, Inc.",
     "organization": "Uphams Corner Health Committee, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2221": {
-    "enrollment": 663,
+    "enrollment": 665,
     "parent_org": "Cambridge Health Alliance",
     "organization": "Cambridge Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2222": {
-    "enrollment": 1141,
+    "enrollment": 1143,
     "parent_org": "Element Care, Inc.",
     "organization": "Element Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2223": {
-    "enrollment": 861,
+    "enrollment": 857,
     "parent_org": "NEIGHBORHEALTH CORPORATION",
     "organization": "NEIGHBORHEALTH CORPORATION",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2224": {
-    "enrollment": 10557,
+    "enrollment": 10504,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2225": {
-    "enrollment": 18175,
+    "enrollment": 18420,
     "parent_org": "CareSource",
     "organization": "CareSource",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2226": {
-    "enrollment": 24723,
+    "enrollment": 24590,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2230": {
-    "enrollment": 44802,
+    "enrollment": 44761,
     "parent_org": "Blue Cross and Blue Shield of Massachusetts, Inc.",
     "organization": "Blue Cross and Blue Shield of Massachusetts, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2235": {
-    "enrollment": 20717,
+    "enrollment": 20909,
     "parent_org": "BayCare Health System, Inc.",
     "organization": "BayCare Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2237": {
-    "enrollment": 862,
+    "enrollment": 866,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2247": {
-    "enrollment": 39248,
+    "enrollment": 39496,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2256": {
-    "enrollment": 100944,
+    "enrollment": 100694,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2261": {
-    "enrollment": 41373,
+    "enrollment": 41458,
     "parent_org": "Blue Cross and Blue Shield of Massachusetts, Inc.",
     "organization": "Blue Cross and Blue Shield of Massachusetts, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2272": {
-    "enrollment": 10565,
+    "enrollment": 10612,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2292": {
-    "enrollment": 8799,
+    "enrollment": 8829,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2293": {
-    "enrollment": 114656,
+    "enrollment": 114627,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2318": {
-    "enrollment": 2276,
+    "enrollment": 2297,
     "parent_org": "Henry Ford Health System",
     "organization": "Henry Ford Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2320": {
-    "enrollment": 163650,
+    "enrollment": 163813,
     "parent_org": "Corewell Health",
     "organization": "Corewell Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2322": {
-    "enrollment": 39163,
+    "enrollment": 39443,
     "parent_org": "Henry Ford Health System",
     "organization": "Henry Ford Health System",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2354": {
-    "enrollment": 86198,
+    "enrollment": 86521,
     "parent_org": "Henry Ford Health System",
     "organization": "Henry Ford Health System",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2368": {
-    "enrollment": 612,
+    "enrollment": 629,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2384": {
-    "enrollment": 837,
+    "enrollment": 843,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2385": {
-    "enrollment": 49117,
+    "enrollment": 48355,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2386": {
-    "enrollment": 153,
+    "enrollment": 156,
     "parent_org": "Appalachian Agency for Senior Citizens, Inc.",
     "organization": "Appalachian Agency for Senior Citizens, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2392": {
-    "enrollment": 739,
+    "enrollment": 726,
     "parent_org": "Kansas Superior Select",
     "organization": "Kansas Superior Select",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2397": {
-    "enrollment": 25,
+    "enrollment": 34,
     "parent_org": "PACE AT HUDSON HEADWATERS, INC.",
     "organization": "PACE AT HUDSON HEADWATERS, INC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2400": {
-    "enrollment": 948,
+    "enrollment": 984,
     "parent_org": "BrightSpring Health Services, Inc.",
     "organization": "BrightSpring Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2406": {
-    "enrollment": 563781,
+    "enrollment": 562226,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2416": {
-    "enrollment": 2061,
+    "enrollment": 2034,
     "parent_org": "PrimeWest Rural MN Health Care Access Initiative",
     "organization": "PrimeWest Rural MN Health Care Access Initiative",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2417": {
-    "enrollment": 330,
+    "enrollment": 328,
     "parent_org": "Itasca County",
     "organization": "Itasca County",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2419": {
-    "enrollment": 962,
+    "enrollment": 948,
     "parent_org": "South Country Health Alliance",
     "organization": "South Country Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2422": {
-    "enrollment": 5655,
+    "enrollment": 5698,
     "parent_org": "HealthPartners, Inc.",
     "organization": "HealthPartners, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2425": {
-    "enrollment": 11645,
+    "enrollment": 11709,
     "parent_org": "Aware Integrated, Inc.",
     "organization": "Aware Integrated, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2441": {
-    "enrollment": 1011,
+    "enrollment": 1033,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2445": {
-    "enrollment": 40982,
+    "enrollment": 40955,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2450": {
-    "enrollment": 113792,
+    "enrollment": 114114,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2458": {
-    "enrollment": 12670,
+    "enrollment": 12788,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2461": {
-    "enrollment": 47188,
+    "enrollment": 47179,
     "parent_org": "Aware Integrated, Inc.",
     "organization": "Aware Integrated, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2462": {
-    "enrollment": 2667,
+    "enrollment": 2705,
     "parent_org": "HealthPartners, Inc.",
     "organization": "HealthPartners, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2463": {
-    "enrollment": 4435,
+    "enrollment": 4406,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2478": {
-    "enrollment": 66,
+    "enrollment": 70,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2486": {
-    "enrollment": 4173,
+    "enrollment": 4118,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2491": {
-    "enrollment": 10274,
+    "enrollment": 10103,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2509": {
-    "enrollment": 70202,
+    "enrollment": 71285,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2526": {
-    "enrollment": 11499,
+    "enrollment": 11571,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2541": {
-    "enrollment": 121,
+    "enrollment": 123,
     "parent_org": "AgeWell PACE",
     "organization": "AgeWell PACE",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2563": {
-    "enrollment": 568,
+    "enrollment": 593,
     "parent_org": "Sentara Health Care (SHC)",
     "organization": "Sentara Health Care (SHC)",
     "plan_type": "HMO",
@@ -1638,49 +1638,49 @@
     "is_group": false
   },
   "H2593": {
-    "enrollment": 11673,
+    "enrollment": 12100,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2610": {
-    "enrollment": 50127,
+    "enrollment": 50209,
     "parent_org": "Lumeris Group Holdings Corporation",
     "organization": "Lumeris Group Holdings Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2624": {
-    "enrollment": 3644,
+    "enrollment": 3663,
     "parent_org": "Risant Health, Inc.",
     "organization": "Risant Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2628": {
-    "enrollment": 43512,
+    "enrollment": 42693,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2630": {
-    "enrollment": 82,
+    "enrollment": 80,
     "parent_org": "Verda Healthcare, Inc.",
     "organization": "Verda Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2663": {
-    "enrollment": 111906,
+    "enrollment": 112567,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2686": {
-    "enrollment": 10114,
+    "enrollment": 10408,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
@@ -1694,98 +1694,98 @@
     "is_group": false
   },
   "H2694": {
-    "enrollment": 5302,
+    "enrollment": 5483,
     "parent_org": "Eternal Health of Delaware, Inc.",
     "organization": "Eternal Health of Delaware, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2697": {
-    "enrollment": 51083,
+    "enrollment": 51705,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2704": {
-    "enrollment": 1525,
+    "enrollment": 1515,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2715": {
-    "enrollment": 604,
+    "enrollment": 618,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2737": {
-    "enrollment": 4864,
+    "enrollment": 4880,
     "parent_org": "Baystate Health, Inc.",
     "organization": "Baystate Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2752": {
-    "enrollment": 387,
+    "enrollment": 368,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2775": {
-    "enrollment": 62145,
+    "enrollment": 61054,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2802": {
-    "enrollment": 395377,
+    "enrollment": 397996,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2815": {
-    "enrollment": 290,
+    "enrollment": 287,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2816": {
-    "enrollment": 1481,
+    "enrollment": 1462,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2819": {
-    "enrollment": 14994,
+    "enrollment": 14944,
     "parent_org": "California Physicians' Service",
     "organization": "California Physicians' Service",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2835": {
-    "enrollment": 247,
+    "enrollment": 249,
     "parent_org": "United Methodist Retirement Communities, Inc.",
     "organization": "United Methodist Retirement Communities, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2836": {
-    "enrollment": 2493,
+    "enrollment": 2497,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2845": {
-    "enrollment": 2409,
+    "enrollment": 2465,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
@@ -1799,7 +1799,7 @@
     "is_group": true
   },
   "H2875": {
-    "enrollment": 8236,
+    "enrollment": 8617,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
@@ -1813,28 +1813,28 @@
     "is_group": false
   },
   "H2915": {
-    "enrollment": 14347,
+    "enrollment": 14248,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2918": {
-    "enrollment": 42,
+    "enrollment": 45,
     "parent_org": "Advocates for a Healthy Community, Inc.",
     "organization": "Advocates for a Healthy Community, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2923": {
-    "enrollment": 15810,
+    "enrollment": 16229,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2926": {
-    "enrollment": 644,
+    "enrollment": 628,
     "parent_org": "PrimeWest Rural MN Health Care Access Initiative",
     "organization": "PrimeWest Rural MN Health Care Access Initiative",
     "plan_type": "HMO",
@@ -1848,14 +1848,14 @@
     "is_group": false
   },
   "H2937": {
-    "enrollment": 165,
+    "enrollment": 163,
     "parent_org": "Senior LIFE Greensburg, Inc.",
     "organization": "Senior LIFE Greensburg, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2941": {
-    "enrollment": 220,
+    "enrollment": 219,
     "parent_org": "Sentara Health Care (SHC)",
     "organization": "Sentara Health Care (SHC)",
     "plan_type": "HMO",
@@ -1869,413 +1869,413 @@
     "is_group": false
   },
   "H2960": {
-    "enrollment": 21729,
+    "enrollment": 21746,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H2962": {
-    "enrollment": 19614,
+    "enrollment": 20288,
     "parent_org": "Ultimate Healthcare Holdings, LLC",
     "organization": "Ultimate Healthcare Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H2992": {
-    "enrollment": 518,
+    "enrollment": 528,
     "parent_org": "SeniorLife Washington, Inc.",
     "organization": "SeniorLife Washington, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3038": {
-    "enrollment": 30453,
+    "enrollment": 29938,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3041": {
-    "enrollment": 2039,
+    "enrollment": 2171,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3048": {
-    "enrollment": 208,
+    "enrollment": 198,
     "parent_org": "Chapters CareNu Inc",
     "organization": "Chapters CareNu Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3060": {
-    "enrollment": 156,
+    "enrollment": 158,
     "parent_org": "Lutheran SeniorLife",
     "organization": "Lutheran SeniorLife",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3071": {
-    "enrollment": 1345,
+    "enrollment": 1290,
     "parent_org": "Group 1001",
     "organization": "Group 1001",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3080": {
-    "enrollment": 9447,
+    "enrollment": 9426,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3084": {
-    "enrollment": 119,
+    "enrollment": 120,
     "parent_org": "International Community Health Services",
     "organization": "International Community Health Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3093": {
-    "enrollment": 14985,
+    "enrollment": 14479,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3113": {
-    "enrollment": 80765,
+    "enrollment": 80013,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3124": {
-    "enrollment": 898,
+    "enrollment": 904,
     "parent_org": "Thomas Jefferson University",
     "organization": "Thomas Jefferson University",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3127": {
-    "enrollment": 3078,
+    "enrollment": 3073,
     "parent_org": "DLP Marquette Health Plan, LLC",
     "organization": "DLP Marquette Health Plan, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3138": {
-    "enrollment": 1231,
+    "enrollment": 1241,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3146": {
-    "enrollment": 56011,
+    "enrollment": 55971,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3152": {
-    "enrollment": 29743,
+    "enrollment": 29874,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3170": {
-    "enrollment": 6671,
+    "enrollment": 6670,
     "parent_org": "Blue Cross Blue Shield of Nebraska",
     "organization": "Blue Cross Blue Shield of Nebraska",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3186": {
-    "enrollment": 2838,
+    "enrollment": 2847,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3192": {
-    "enrollment": 26876,
+    "enrollment": 27128,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3204": {
-    "enrollment": 53833,
+    "enrollment": 53736,
     "parent_org": "Presbyterian Healthcare Services",
     "organization": "Presbyterian Healthcare Services",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3219": {
-    "enrollment": 55154,
+    "enrollment": 55666,
     "parent_org": "Allina Health and Aetna Insurance Holding Company",
     "organization": "Allina Health and Aetna Insurance Holding Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3239": {
-    "enrollment": 51891,
+    "enrollment": 52471,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3240": {
-    "enrollment": 14298,
+    "enrollment": 14276,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3251": {
-    "enrollment": 20686,
+    "enrollment": 20696,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3256": {
-    "enrollment": 56309,
+    "enrollment": 56177,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3259": {
-    "enrollment": 29717,
+    "enrollment": 29910,
     "parent_org": "BlueCross BlueShield of Tennessee",
     "organization": "BlueCross BlueShield of Tennessee",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3274": {
-    "enrollment": 517,
+    "enrollment": 543,
     "parent_org": "Curana Health Holdings, LLC",
     "organization": "Curana Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3276": {
-    "enrollment": 492,
+    "enrollment": 489,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3284": {
-    "enrollment": 261,
+    "enrollment": 269,
     "parent_org": "MultiCare Health Systems",
     "organization": "MultiCare Health Systems",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3288": {
-    "enrollment": 65973,
+    "enrollment": 66224,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3291": {
-    "enrollment": 2513,
+    "enrollment": 2577,
     "parent_org": "UNICO Services, Inc.",
     "organization": "UNICO Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3305": {
-    "enrollment": 26879,
+    "enrollment": 26896,
     "parent_org": "MVP Health Care, Inc.",
     "organization": "MVP Health Care, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3312": {
-    "enrollment": 101220,
+    "enrollment": 102631,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3321": {
-    "enrollment": 566,
+    "enrollment": 563,
     "parent_org": "Loretto Management Corporation",
     "organization": "Loretto Management Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3322": {
-    "enrollment": 432,
+    "enrollment": 434,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3329": {
-    "enrollment": 2699,
+    "enrollment": 2789,
     "parent_org": "CenterLight Health System, Inc.",
     "organization": "CenterLight Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3330": {
-    "enrollment": 35012,
+    "enrollment": 34983,
     "parent_org": "EmblemHealth, Inc.",
     "organization": "EmblemHealth, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3331": {
-    "enrollment": 783,
+    "enrollment": 798,
     "parent_org": "Rochester Regional Health",
     "organization": "Rochester Regional Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3335": {
-    "enrollment": 84212,
+    "enrollment": 84524,
     "parent_org": "Lifetime Healthcare, Inc.",
     "organization": "Lifetime Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3344": {
-    "enrollment": 3910,
+    "enrollment": 3897,
     "parent_org": "Independent Health Association, Inc.",
     "organization": "Independent Health Association, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3347": {
-    "enrollment": 25783,
+    "enrollment": 26122,
     "parent_org": "Elderplan, Inc.",
     "organization": "Elderplan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3351": {
-    "enrollment": 168449,
+    "enrollment": 169119,
     "parent_org": "Lifetime Healthcare, Inc.",
     "organization": "Lifetime Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3359": {
-    "enrollment": 350349,
+    "enrollment": 352079,
     "parent_org": "Healthfirst, Inc.",
     "organization": "Healthfirst, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3362": {
-    "enrollment": 41516,
+    "enrollment": 41435,
     "parent_org": "Independent Health Association, Inc.",
     "organization": "Independent Health Association, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3379": {
-    "enrollment": 99698,
+    "enrollment": 100119,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3384": {
-    "enrollment": 22694,
+    "enrollment": 22689,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3387": {
-    "enrollment": 155801,
+    "enrollment": 153344,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3388": {
-    "enrollment": 68990,
+    "enrollment": 69065,
     "parent_org": "Lifetime Healthcare, Inc.",
     "organization": "Lifetime Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3404": {
-    "enrollment": 36085,
+    "enrollment": 36306,
     "parent_org": "CuraCor Solutions Corp.",
     "organization": "CuraCor Solutions Corp.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3407": {
-    "enrollment": 1650,
+    "enrollment": 1696,
     "parent_org": "El Paso County Hospital District",
     "organization": "El Paso County Hospital District",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3418": {
-    "enrollment": 47944,
+    "enrollment": 47504,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3419": {
-    "enrollment": 219,
+    "enrollment": 234,
     "parent_org": "Perennial Consortium, LLC",
     "organization": "Perennial Consortium, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3430": {
-    "enrollment": 267,
+    "enrollment": 270,
     "parent_org": "Empath Health, Inc.",
     "organization": "Empath Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3443": {
-    "enrollment": 9312,
+    "enrollment": 9645,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3447": {
-    "enrollment": 154064,
+    "enrollment": 153871,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3449": {
-    "enrollment": 138085,
+    "enrollment": 139871,
     "parent_org": "CuraCor Solutions Corp.",
     "organization": "CuraCor Solutions Corp.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3467": {
-    "enrollment": 981,
+    "enrollment": 954,
     "parent_org": "First Sacramento Capital Funding LLC",
     "organization": "First Sacramento Capital Funding LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3473": {
-    "enrollment": 265,
+    "enrollment": 266,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
@@ -2289,35 +2289,35 @@
     "is_group": false
   },
   "H3499": {
-    "enrollment": 3356,
+    "enrollment": 3520,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3517": {
-    "enrollment": 373,
+    "enrollment": 378,
     "parent_org": "Humboldt Senior Resource Center, Inc.",
     "organization": "Humboldt Senior Resource Center, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3522": {
-    "enrollment": 95,
+    "enrollment": 111,
     "parent_org": "Reid Hospital & Health Care Services, Inc.",
     "organization": "Reid Hospital & Health Care Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3528": {
-    "enrollment": 48329,
+    "enrollment": 47887,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3533": {
-    "enrollment": 29158,
+    "enrollment": 28794,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
@@ -2331,245 +2331,245 @@
     "is_group": true
   },
   "H3551": {
-    "enrollment": 2002,
+    "enrollment": 2212,
     "parent_org": "Eternal Health of Delaware, Inc.",
     "organization": "Eternal Health of Delaware, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3557": {
-    "enrollment": 2063,
+    "enrollment": 2089,
     "parent_org": "Blue Cross & Blue Shield of Rhode Island",
     "organization": "Blue Cross & Blue Shield of Rhode Island",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3561": {
-    "enrollment": 48060,
+    "enrollment": 47433,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3563": {
-    "enrollment": 416,
+    "enrollment": 421,
     "parent_org": "Gary and Mary West Senior Services, Inc.",
     "organization": "Gary and Mary West Senior Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3597": {
-    "enrollment": 21325,
+    "enrollment": 21644,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3613": {
-    "enrollment": 596,
+    "enrollment": 615,
     "parent_org": "McGregor at Overlook",
     "organization": "McGregor at Overlook",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3653": {
-    "enrollment": 15204,
+    "enrollment": 15206,
     "parent_org": "MEDICAL MUTUAL OF OHIO",
     "organization": "MEDICAL MUTUAL OF OHIO",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3655": {
-    "enrollment": 148279,
+    "enrollment": 146696,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3660": {
-    "enrollment": 34527,
+    "enrollment": 34592,
     "parent_org": "General Catalyst Group Management Holdings LP",
     "organization": "General Catalyst Group Management Holdings LP",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3664": {
-    "enrollment": 14524,
+    "enrollment": 14515,
     "parent_org": "Aultman Health Foundation",
     "organization": "Aultman Health Foundation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3668": {
-    "enrollment": 57717,
+    "enrollment": 57768,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3672": {
-    "enrollment": 6786,
+    "enrollment": 6740,
     "parent_org": "The Health Plan of West Virginia, Inc.",
     "organization": "The Health Plan of West Virginia, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3706": {
-    "enrollment": 18826,
+    "enrollment": 18886,
     "parent_org": "MHH Healthcare, L.P.",
     "organization": "MHH Healthcare, L.P.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3708": {
-    "enrollment": 444,
+    "enrollment": 435,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3727": {
-    "enrollment": 2335,
+    "enrollment": 2341,
     "parent_org": "SNP Holdings, LLC",
     "organization": "SNP Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3740": {
-    "enrollment": 32,
+    "enrollment": 35,
     "parent_org": "West Baltimore PACE Community Coalition LLC",
     "organization": "West Baltimore PACE Community Coalition LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3748": {
-    "enrollment": 4508,
+    "enrollment": 4449,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3755": {
-    "enrollment": 37702,
+    "enrollment": 37701,
     "parent_org": "St Francis Health System & St John Health System",
     "organization": "St Francis Health System & St John Health System",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3777": {
-    "enrollment": 2025,
+    "enrollment": 2003,
     "parent_org": "CuraCor Solutions Corp.",
     "organization": "CuraCor Solutions Corp.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3794": {
-    "enrollment": 46455,
+    "enrollment": 46488,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3800": {
-    "enrollment": 1200,
+    "enrollment": 1201,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3805": {
-    "enrollment": 282328,
+    "enrollment": 284341,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3809": {
-    "enrollment": 1738,
+    "enrollment": 1725,
     "parent_org": "Providence Health & Services",
     "organization": "Providence Health & Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3810": {
-    "enrollment": 2470,
+    "enrollment": 2462,
     "parent_org": "AllCare Health, Inc.",
     "organization": "AllCare Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3811": {
-    "enrollment": 1441,
+    "enrollment": 1425,
     "parent_org": "Samaritan Health Services, Inc.",
     "organization": "Samaritan Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3814": {
-    "enrollment": 2092,
+    "enrollment": 2086,
     "parent_org": "ATRIO Health Plans",
     "organization": "ATRIO Health Plans",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3815": {
-    "enrollment": 216052,
+    "enrollment": 218787,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3817": {
-    "enrollment": 51339,
+    "enrollment": 51030,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3822": {
-    "enrollment": 21376,
+    "enrollment": 21283,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3828": {
-    "enrollment": 719,
+    "enrollment": 716,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3832": {
-    "enrollment": 35819,
+    "enrollment": 36043,
     "parent_org": "Hawaii Medical Service Association",
     "organization": "Hawaii Medical Service Association",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3864": {
-    "enrollment": 52660,
+    "enrollment": 52539,
     "parent_org": "PacificSource",
     "organization": "PacificSource",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3868": {
-    "enrollment": 6268,
+    "enrollment": 6492,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3890": {
-    "enrollment": 6810,
+    "enrollment": 6814,
     "parent_org": "Johns Hopkins Healthcare LLC",
     "organization": "Johns Hopkins Healthcare LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3907": {
-    "enrollment": 129529,
+    "enrollment": 129401,
     "parent_org": "UPMC Health System",
     "organization": "UPMC Health System",
     "plan_type": "HMO",
@@ -2583,525 +2583,525 @@
     "is_group": false
   },
   "H3909": {
-    "enrollment": 22017,
+    "enrollment": 22080,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3916": {
-    "enrollment": 232110,
+    "enrollment": 232437,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3917": {
-    "enrollment": 802,
+    "enrollment": 786,
     "parent_org": "UPMC Health System",
     "organization": "UPMC Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3918": {
-    "enrollment": 543,
+    "enrollment": 537,
     "parent_org": "Living Independence for the Elderly Pittsburgh Inc",
     "organization": "Living Independence for the Elderly Pittsburgh Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3919": {
-    "enrollment": 746,
+    "enrollment": 759,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3923": {
-    "enrollment": 42113,
+    "enrollment": 42129,
     "parent_org": "CAPITAL BLUE CROSS",
     "organization": "CAPITAL BLUE CROSS",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3924": {
-    "enrollment": 24212,
+    "enrollment": 24261,
     "parent_org": "Risant Health, Inc.",
     "organization": "Risant Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3925": {
-    "enrollment": 219,
+    "enrollment": 220,
     "parent_org": "Pennsylvania PACE, Inc.",
     "organization": "Pennsylvania PACE, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3928": {
-    "enrollment": 4867,
+    "enrollment": 4897,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3931": {
-    "enrollment": 70672,
+    "enrollment": 70692,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3933": {
-    "enrollment": 37,
+    "enrollment": 39,
     "parent_org": "OSF Healthcare System",
     "organization": "OSF Healthcare System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3942": {
-    "enrollment": 112,
+    "enrollment": 111,
     "parent_org": "EveryAge",
     "organization": "EveryAge",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3949": {
-    "enrollment": 37257,
+    "enrollment": 37465,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3952": {
-    "enrollment": 91519,
+    "enrollment": 91273,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3954": {
-    "enrollment": 71766,
+    "enrollment": 71796,
     "parent_org": "Risant Health, Inc.",
     "organization": "Risant Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3957": {
-    "enrollment": 81598,
+    "enrollment": 81403,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3959": {
-    "enrollment": 204775,
+    "enrollment": 205154,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3962": {
-    "enrollment": 8437,
+    "enrollment": 8378,
     "parent_org": "CAPITAL BLUE CROSS",
     "organization": "CAPITAL BLUE CROSS",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3975": {
-    "enrollment": 3145,
+    "enrollment": 2998,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H3979": {
-    "enrollment": 3199,
+    "enrollment": 3166,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H3991": {
-    "enrollment": 35,
+    "enrollment": 48,
     "parent_org": "Valir PACE Virginia, LLC",
     "organization": "Valir PACE Virginia, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4003": {
-    "enrollment": 95931,
+    "enrollment": 95534,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4004": {
-    "enrollment": 102262,
+    "enrollment": 102018,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4005": {
-    "enrollment": 6011,
+    "enrollment": 5999,
     "parent_org": "Guidewell Mutual Holding Corporation",
     "organization": "Guidewell Mutual Holding Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4026": {
-    "enrollment": 3329,
+    "enrollment": 3359,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4032": {
-    "enrollment": 7546,
+    "enrollment": 8079,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4036": {
-    "enrollment": 355498,
+    "enrollment": 355838,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4045": {
-    "enrollment": 11674,
+    "enrollment": 11722,
     "parent_org": "SANTA CLARA COUNTY HEALTH AUTHORITY",
     "organization": "SANTA CLARA COUNTY HEALTH AUTHORITY",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4053": {
-    "enrollment": 166,
+    "enrollment": 178,
     "parent_org": "Prisma Health",
     "organization": "Prisma Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4054": {
-    "enrollment": 2324,
+    "enrollment": 2368,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4057": {
-    "enrollment": 885,
+    "enrollment": 961,
     "parent_org": "Kern Health Systems (KHS)",
     "organization": "Kern Health Systems (KHS)",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4073": {
-    "enrollment": 5731,
+    "enrollment": 5751,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4074": {
-    "enrollment": 158,
+    "enrollment": 159,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4091": {
-    "enrollment": 3538,
+    "enrollment": 3457,
     "parent_org": "Associated Care Ventures, Inc.",
     "organization": "Associated Care Ventures, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4093": {
-    "enrollment": 778,
+    "enrollment": 788,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4105": {
-    "enrollment": 430,
+    "enrollment": 440,
     "parent_org": "PACE Organization of Rhode Island",
     "organization": "PACE Organization of Rhode Island",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4118": {
-    "enrollment": 288,
+    "enrollment": 289,
     "parent_org": "Utd Methodist Retirement Communities of SE MI",
     "organization": "Utd Methodist Retirement Communities of SE MI",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4140": {
-    "enrollment": 24688,
+    "enrollment": 25103,
     "parent_org": "DOCTORS HEALTHCARE PLANS, INC.",
     "organization": "DOCTORS HEALTHCARE PLANS, INC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4141": {
-    "enrollment": 122733,
+    "enrollment": 123543,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4142": {
-    "enrollment": 156,
+    "enrollment": 154,
     "parent_org": "Cherokee Nation Comprehensive Care Agency",
     "organization": "Cherokee Nation Comprehensive Care Agency",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4152": {
-    "enrollment": 73776,
+    "enrollment": 73647,
     "parent_org": "Blue Cross & Blue Shield of Rhode Island",
     "organization": "Blue Cross & Blue Shield of Rhode Island",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4158": {
-    "enrollment": 8206,
+    "enrollment": 8090,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4161": {
-    "enrollment": 51694,
+    "enrollment": 51631,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4172": {
-    "enrollment": 1230,
+    "enrollment": 1248,
     "parent_org": "Missouri Healthcare Advisors, LLC",
     "organization": "Missouri Healthcare Advisors, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4185": {
-    "enrollment": 351,
+    "enrollment": 363,
     "parent_org": "Neighborhood HealthCare",
     "organization": "Neighborhood HealthCare",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4193": {
-    "enrollment": 4293,
+    "enrollment": 4297,
     "parent_org": "Henry Ford Health System",
     "organization": "Henry Ford Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4203": {
-    "enrollment": 236,
+    "enrollment": 239,
     "parent_org": "Prisma Health",
     "organization": "Prisma Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4213": {
-    "enrollment": 2147,
+    "enrollment": 2151,
     "parent_org": "USAble Mutual Insurance Company",
     "organization": "USAble Mutual Insurance Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4227": {
-    "enrollment": 22929,
+    "enrollment": 22632,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4232": {
-    "enrollment": 251,
+    "enrollment": 234,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4235": {
-    "enrollment": 341,
+    "enrollment": 347,
     "parent_org": "CaroMont Health, Inc.",
     "organization": "CaroMont Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4256": {
-    "enrollment": 225,
+    "enrollment": 228,
     "parent_org": "PACE North",
     "organization": "PACE North",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4279": {
-    "enrollment": 37341,
+    "enrollment": 37348,
     "parent_org": "UPMC Health System",
     "organization": "UPMC Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4286": {
-    "enrollment": 39974,
+    "enrollment": 40157,
     "parent_org": "LMC Family Holdings, LLC",
     "organization": "LMC Family Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4305": {
-    "enrollment": 349,
+    "enrollment": 348,
     "parent_org": "St. Bernard's Healthcare",
     "organization": "St. Bernard's Healthcare",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4326": {
-    "enrollment": 207,
+    "enrollment": 210,
     "parent_org": "PACE @ Home",
     "organization": "PACE @ Home",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4329": {
-    "enrollment": 27966,
+    "enrollment": 26394,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4346": {
-    "enrollment": 6701,
+    "enrollment": 6775,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4348": {
-    "enrollment": 4207,
+    "enrollment": 4264,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4371": {
-    "enrollment": 33,
+    "enrollment": 48,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4393": {
-    "enrollment": 763,
+    "enrollment": 784,
     "parent_org": "Catholic Health Care System",
     "organization": "Catholic Health Care System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4402": {
-    "enrollment": 247,
+    "enrollment": 248,
     "parent_org": "Ascension Health Alliance",
     "organization": "Ascension Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4407": {
-    "enrollment": 14121,
+    "enrollment": 14189,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4439": {
-    "enrollment": 62,
+    "enrollment": 53,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4444": {
-    "enrollment": 4191,
+    "enrollment": 4174,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4445": {
-    "enrollment": 0,
+    "enrollment": 14,
     "parent_org": "Tungsten Health Holdings, LLC",
     "organization": "Tungsten Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4461": {
-    "enrollment": 356139,
+    "enrollment": 368211,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4471": {
-    "enrollment": 104070,
+    "enrollment": 104401,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4473": {
-    "enrollment": 1138,
+    "enrollment": 1210,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4490": {
-    "enrollment": 641,
+    "enrollment": 681,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4497": {
-    "enrollment": 11543,
+    "enrollment": 11573,
     "parent_org": "MEDICAL MUTUAL OF OHIO",
     "organization": "MEDICAL MUTUAL OF OHIO",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4499": {
-    "enrollment": 9067,
+    "enrollment": 9101,
     "parent_org": "Sentara Health Care (SHC)",
     "organization": "Sentara Health Care (SHC)",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4506": {
-    "enrollment": 29477,
+    "enrollment": 29615,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4513": {
-    "enrollment": 376642,
+    "enrollment": 379674,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4514": {
-    "enrollment": 147964,
+    "enrollment": 147739,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -3115,294 +3115,294 @@
     "is_group": false
   },
   "H4518": {
-    "enrollment": 806,
+    "enrollment": 808,
     "parent_org": "Bienvivir Senior Health Services",
     "organization": "Bienvivir Senior Health Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4523": {
-    "enrollment": 35355,
+    "enrollment": 36239,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4527": {
-    "enrollment": 195539,
+    "enrollment": 195997,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4537": {
-    "enrollment": 2536,
+    "enrollment": 2394,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4538": {
-    "enrollment": 97,
+    "enrollment": 104,
     "parent_org": "Seen Health San Gabriel Valley, LLC",
     "organization": "Seen Health San Gabriel Valley, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4544": {
-    "enrollment": 8375,
+    "enrollment": 8588,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4545": {
-    "enrollment": 88,
+    "enrollment": 98,
     "parent_org": "K-DAY INC",
     "organization": "K-DAY INC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4604": {
-    "enrollment": 138899,
+    "enrollment": 138770,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4605": {
-    "enrollment": 7105,
+    "enrollment": 7083,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4610": {
-    "enrollment": 4188,
+    "enrollment": 4161,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4623": {
-    "enrollment": 11252,
+    "enrollment": 11113,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4624": {
-    "enrollment": 33272,
+    "enrollment": 34604,
     "parent_org": "Zing Health Consolidator, Inc",
     "organization": "Zing Health Consolidator, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4626": {
-    "enrollment": 105,
+    "enrollment": 108,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4647": {
-    "enrollment": 11296,
+    "enrollment": 11465,
     "parent_org": "The Regents of the University of California",
     "organization": "The Regents of the University of California",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4661": {
-    "enrollment": 3777,
+    "enrollment": 3819,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4676": {
-    "enrollment": 1592,
+    "enrollment": 1585,
     "parent_org": "Troy Holdings, Inc.",
     "organization": "Troy Holdings, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4694": {
-    "enrollment": 36399,
+    "enrollment": 36582,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4704": {
-    "enrollment": 8421,
+    "enrollment": 8305,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4711": {
-    "enrollment": 8311,
+    "enrollment": 8269,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4714": {
-    "enrollment": 269,
+    "enrollment": 268,
     "parent_org": "PACE of the Southern Piedmont, Inc.",
     "organization": "PACE of the Southern Piedmont, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4733": {
-    "enrollment": 9659,
+    "enrollment": 9751,
     "parent_org": "Community Health Group",
     "organization": "Community Health Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4739": {
-    "enrollment": 2653,
+    "enrollment": 2716,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4754": {
-    "enrollment": 2514,
+    "enrollment": 2504,
     "parent_org": "PacificSource",
     "organization": "PacificSource",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4808": {
-    "enrollment": 11100,
+    "enrollment": 11294,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4835": {
-    "enrollment": 3521,
+    "enrollment": 3565,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4847": {
-    "enrollment": 6094,
+    "enrollment": 6142,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4868": {
-    "enrollment": 42666,
+    "enrollment": 42131,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4869": {
-    "enrollment": 4280,
+    "enrollment": 4566,
     "parent_org": "Gold Kidney Health Plan",
     "organization": "Gold Kidney Health Plan",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4875": {
-    "enrollment": 110554,
+    "enrollment": 110871,
     "parent_org": "Corewell Health",
     "organization": "Corewell Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4882": {
-    "enrollment": 47742,
+    "enrollment": 47907,
     "parent_org": "HealthPartners, Inc.",
     "organization": "HealthPartners, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4909": {
-    "enrollment": 10370,
+    "enrollment": 10271,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4919": {
-    "enrollment": 125,
+    "enrollment": 130,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4931": {
-    "enrollment": 10871,
+    "enrollment": 10860,
     "parent_org": "Banner Health",
     "organization": "Banner Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4937": {
-    "enrollment": 42378,
+    "enrollment": 42647,
     "parent_org": "California Physicians' Service",
     "organization": "California Physicians' Service",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4939": {
-    "enrollment": 48863,
+    "enrollment": 49192,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H4961": {
-    "enrollment": 7811,
+    "enrollment": 7838,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4982": {
-    "enrollment": 9935,
+    "enrollment": 9706,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H4999": {
-    "enrollment": 708,
+    "enrollment": 727,
     "parent_org": "One Senior Care, Inc.",
     "organization": "One Senior Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5007": {
-    "enrollment": 1269,
+    "enrollment": 1295,
     "parent_org": "Providence Health & Services",
     "organization": "Providence Health & Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5008": {
-    "enrollment": 61708,
+    "enrollment": 59600,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5009": {
-    "enrollment": 10401,
+    "enrollment": 10345,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5015": {
-    "enrollment": 2678,
+    "enrollment": 2699,
     "parent_org": "Regency ISNP Holdings LLC",
     "organization": "Regency ISNP Holdings LLC",
     "plan_type": "HMO",
@@ -3416,42 +3416,42 @@
     "is_group": false
   },
   "H5042": {
-    "enrollment": 3553,
+    "enrollment": 3560,
     "parent_org": "Lifetime Healthcare, Inc.",
     "organization": "Lifetime Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5050": {
-    "enrollment": 98818,
+    "enrollment": 98639,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5080": {
-    "enrollment": 48,
+    "enrollment": 50,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5085": {
-    "enrollment": 77,
+    "enrollment": 76,
     "parent_org": "Community PACE at Home, Inc",
     "organization": "Community PACE at Home, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5087": {
-    "enrollment": 14106,
+    "enrollment": 13665,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5106": {
-    "enrollment": 15334,
+    "enrollment": 15260,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
@@ -3465,42 +3465,42 @@
     "is_group": true
   },
   "H5119": {
-    "enrollment": 291,
+    "enrollment": 313,
     "parent_org": "Contra Costa Health Services",
     "organization": "Contra Costa Health Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5124": {
-    "enrollment": 309,
+    "enrollment": 334,
     "parent_org": "Franciscan Alliance, Inc.",
     "organization": "Franciscan Alliance, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5141": {
-    "enrollment": 150583,
+    "enrollment": 151100,
     "parent_org": "Clover Health Holdings, Inc.",
     "organization": "Clover Health Holdings, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5163": {
-    "enrollment": 3924,
+    "enrollment": 3937,
     "parent_org": "Verda Healthcare, Inc.",
     "organization": "Verda Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5167": {
-    "enrollment": 1033,
+    "enrollment": 1047,
     "parent_org": "Bethesda Foundation",
     "organization": "Bethesda Foundation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5178": {
-    "enrollment": 481,
+    "enrollment": 462,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
@@ -3514,63 +3514,63 @@
     "is_group": true
   },
   "H5209": {
-    "enrollment": 2448,
+    "enrollment": 2481,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5211": {
-    "enrollment": 78961,
+    "enrollment": 78994,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5212": {
-    "enrollment": 489,
+    "enrollment": 485,
     "parent_org": "Community Care, Inc.",
     "organization": "Community Care, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5213": {
-    "enrollment": 421,
+    "enrollment": 419,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5215": {
-    "enrollment": 127746,
+    "enrollment": 128639,
     "parent_org": "Network Health, Inc.",
     "organization": "Network Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5216": {
-    "enrollment": 2411970,
+    "enrollment": 2392227,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5232": {
-    "enrollment": 2055,
+    "enrollment": 2069,
     "parent_org": "MEDICAL MUTUAL OF OHIO",
     "organization": "MEDICAL MUTUAL OF OHIO",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5244": {
-    "enrollment": 740,
+    "enrollment": 758,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5253": {
-    "enrollment": 1130921,
+    "enrollment": 1132661,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -3584,100 +3584,107 @@
     "is_group": false
   },
   "H5262": {
-    "enrollment": 18834,
+    "enrollment": 18860,
     "parent_org": "University of Wisconsin Hospitals and Clincs Autho",
     "organization": "University of Wisconsin Hospitals and Clincs Autho",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5264": {
-    "enrollment": 10571,
+    "enrollment": 10513,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5272": {
-    "enrollment": 5328,
+    "enrollment": 5364,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5273": {
-    "enrollment": 11047,
+    "enrollment": 11077,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5294": {
-    "enrollment": 16422,
+    "enrollment": 16287,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5296": {
-    "enrollment": 29682,
+    "enrollment": 30411,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5299": {
-    "enrollment": 13704,
+    "enrollment": 14268,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5302": {
-    "enrollment": 40945,
+    "enrollment": 42145,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5314": {
-    "enrollment": 6766,
+    "enrollment": 6783,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5322": {
-    "enrollment": 216474,
+    "enrollment": 216057,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5325": {
-    "enrollment": 18561,
+    "enrollment": 18540,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5361": {
-    "enrollment": 7568,
+    "enrollment": 7561,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5374": {
-    "enrollment": 1036,
+    "enrollment": 1044,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5377": {
-    "enrollment": 3104,
+    "enrollment": 3297,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
+    "plan_type": "HMO",
+    "is_group": false
+  },
+  "H5380": {
+    "enrollment": 0,
+    "parent_org": "Vista Community Clinic",
+    "organization": "Vista Community Clinic",
     "plan_type": "HMO",
     "is_group": false
   },
@@ -3689,147 +3696,147 @@
     "is_group": false
   },
   "H5386": {
-    "enrollment": 19143,
+    "enrollment": 19328,
     "parent_org": "Sharp Healthcare",
     "organization": "Sharp Healthcare",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5397": {
-    "enrollment": 2885,
+    "enrollment": 3051,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5403": {
-    "enrollment": 1685,
+    "enrollment": 1701,
     "parent_org": "On Lok, Inc.",
     "organization": "On Lok, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5405": {
-    "enrollment": 1243,
+    "enrollment": 1244,
     "parent_org": "Center For Elders Independence",
     "organization": "Center For Elders Independence",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5406": {
-    "enrollment": 452,
+    "enrollment": 460,
     "parent_org": "Sutter Valley Hospitals",
     "organization": "Sutter Valley Hospitals",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5410": {
-    "enrollment": 15977,
+    "enrollment": 15839,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5420": {
-    "enrollment": 64291,
+    "enrollment": 64919,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5422": {
-    "enrollment": 13193,
+    "enrollment": 13003,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5425": {
-    "enrollment": 390107,
+    "enrollment": 394603,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5427": {
-    "enrollment": 90401,
+    "enrollment": 91357,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5431": {
-    "enrollment": 67013,
+    "enrollment": 67431,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5433": {
-    "enrollment": 18675,
+    "enrollment": 18672,
     "parent_org": "Orange County Health Authority",
     "organization": "Orange County Health Authority",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5434": {
-    "enrollment": 61367,
+    "enrollment": 61170,
     "parent_org": "Guidewell Mutual Holding Corporation",
     "organization": "Guidewell Mutual Holding Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5435": {
-    "enrollment": 1411,
+    "enrollment": 1392,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5439": {
-    "enrollment": 20245,
+    "enrollment": 19741,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5447": {
-    "enrollment": 654,
+    "enrollment": 686,
     "parent_org": "Bexar County Hospital District",
     "organization": "Bexar County Hospital District",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5453": {
-    "enrollment": 39888,
+    "enrollment": 41071,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5454": {
-    "enrollment": 454,
+    "enrollment": 439,
     "parent_org": "Group 1001",
     "organization": "Group 1001",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5471": {
-    "enrollment": 36594,
+    "enrollment": 35680,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5472": {
-    "enrollment": 9732,
+    "enrollment": 9905,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5475": {
-    "enrollment": 20255,
+    "enrollment": 20107,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
@@ -3843,35 +3850,35 @@
     "is_group": false
   },
   "H5496": {
-    "enrollment": 50233,
+    "enrollment": 50829,
     "parent_org": "Imperial Health Plan of California",
     "organization": "Imperial Health Plan of California",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5521": {
-    "enrollment": 1010856,
+    "enrollment": 1012340,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5522": {
-    "enrollment": 1418862,
+    "enrollment": 1419669,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5525": {
-    "enrollment": 173745,
+    "enrollment": 172884,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5526": {
-    "enrollment": 13746,
+    "enrollment": 13747,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
@@ -3885,7 +3892,7 @@
     "is_group": true
   },
   "H5533": {
-    "enrollment": 57680,
+    "enrollment": 57776,
     "parent_org": "UPMC Health System",
     "organization": "UPMC Health System",
     "plan_type": "HMO",
@@ -3899,84 +3906,84 @@
     "is_group": false
   },
   "H5549": {
-    "enrollment": 62221,
+    "enrollment": 64626,
     "parent_org": "Visiting Nurse Service of New York",
     "organization": "Visiting Nurse Service of New York",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5577": {
-    "enrollment": 351992,
+    "enrollment": 353158,
     "parent_org": "MHH Healthcare, L.P.",
     "organization": "MHH Healthcare, L.P.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5580": {
-    "enrollment": 10730,
+    "enrollment": 10749,
     "parent_org": "Mercy Care",
     "organization": "Mercy Care",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5587": {
-    "enrollment": 8647,
+    "enrollment": 8619,
     "parent_org": "Blue Cross Blue Shield of Arizona",
     "organization": "Blue Cross Blue Shield of Arizona",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5590": {
-    "enrollment": 25967,
+    "enrollment": 26289,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5591": {
-    "enrollment": 62730,
+    "enrollment": 62711,
     "parent_org": "Martin's Point Health Care, Inc.",
     "organization": "Martin's Point Health Care, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5593": {
-    "enrollment": 3755,
+    "enrollment": 3880,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5594": {
-    "enrollment": 80109,
+    "enrollment": 80231,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5599": {
-    "enrollment": 67175,
+    "enrollment": 68265,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5608": {
-    "enrollment": 5063,
+    "enrollment": 5086,
     "parent_org": "Denver Health and Hospital Authority",
     "organization": "Denver Health and Hospital Authority",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5610": {
-    "enrollment": 376,
+    "enrollment": 390,
     "parent_org": "Care Resources",
     "organization": "Care Resources",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5619": {
-    "enrollment": 487230,
+    "enrollment": 485874,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
@@ -3990,14 +3997,14 @@
     "is_group": false
   },
   "H5628": {
-    "enrollment": 16904,
+    "enrollment": 16808,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5629": {
-    "enrollment": 1254,
+    "enrollment": 1280,
     "parent_org": "St. Paul\u00e2\u20ac\u2122s Episcopal Home",
     "organization": "St. Paul\u00e2\u20ac\u2122s Episcopal Home",
     "plan_type": "HMO",
@@ -4011,343 +4018,343 @@
     "is_group": true
   },
   "H5649": {
-    "enrollment": 38523,
+    "enrollment": 36284,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5652": {
-    "enrollment": 6873,
+    "enrollment": 6884,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5692": {
-    "enrollment": 614,
+    "enrollment": 688,
     "parent_org": "SANTA CRUZ MONTEREY MERCED SAN BENITO MARIPOSA MAN",
     "organization": "SANTA CRUZ MONTEREY MERCED SAN BENITO MARIPOSA MAN",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5703": {
-    "enrollment": 502,
+    "enrollment": 497,
     "parent_org": "South Country Health Alliance",
     "organization": "South Country Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5718": {
-    "enrollment": 9158,
+    "enrollment": 9585,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5734": {
-    "enrollment": 223,
+    "enrollment": 270,
     "parent_org": "SAN JOAQUIN COUNTY HEALTH COMMISSION",
     "organization": "SAN JOAQUIN COUNTY HEALTH COMMISSION",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5774": {
-    "enrollment": 115251,
+    "enrollment": 115941,
     "parent_org": "Guidewell Mutual Holding Corporation",
     "organization": "Guidewell Mutual Holding Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5779": {
-    "enrollment": 12571,
+    "enrollment": 12635,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5793": {
-    "enrollment": 59368,
+    "enrollment": 60645,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5810": {
-    "enrollment": 1256,
+    "enrollment": 1302,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5822": {
-    "enrollment": 578,
+    "enrollment": 575,
     "parent_org": "Midland Care Connection, Inc.",
     "organization": "Midland Care Connection, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5823": {
-    "enrollment": 13126,
+    "enrollment": 13136,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5826": {
-    "enrollment": 8960,
+    "enrollment": 8899,
     "parent_org": "Community Health Plan of Washington",
     "organization": "Community Health Plan of Washington",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5828": {
-    "enrollment": 26921,
+    "enrollment": 26910,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5843": {
-    "enrollment": 6946,
+    "enrollment": 7457,
     "parent_org": "Banner Health",
     "organization": "Banner Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5852": {
-    "enrollment": 591,
+    "enrollment": 586,
     "parent_org": "AIDS Healthcare Foundation",
     "organization": "AIDS Healthcare Foundation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5854": {
-    "enrollment": 36239,
+    "enrollment": 36492,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5859": {
-    "enrollment": 13601,
+    "enrollment": 13387,
     "parent_org": "CareOregon, Inc.",
     "organization": "CareOregon, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5883": {
-    "enrollment": 61805,
+    "enrollment": 60934,
     "parent_org": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "organization": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5900": {
-    "enrollment": 43432,
+    "enrollment": 43503,
     "parent_org": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "organization": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5902": {
-    "enrollment": 472,
+    "enrollment": 469,
     "parent_org": "Senior LIFE Altoona, Inc.",
     "organization": "Senior LIFE Altoona, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5926": {
-    "enrollment": 15775,
+    "enrollment": 15710,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5928": {
-    "enrollment": 8049,
+    "enrollment": 7938,
     "parent_org": "California Physicians' Service",
     "organization": "California Physicians' Service",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5932": {
-    "enrollment": 41600,
+    "enrollment": 41477,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5934": {
-    "enrollment": 576,
+    "enrollment": 582,
     "parent_org": "Chapters Health System, Inc.",
     "organization": "Chapters Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5938": {
-    "enrollment": 26099,
+    "enrollment": 26094,
     "parent_org": "Guidewell Mutual Holding Corporation",
     "organization": "Guidewell Mutual Holding Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5943": {
-    "enrollment": 635,
+    "enrollment": 636,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5945": {
-    "enrollment": 23418,
+    "enrollment": 23410,
     "parent_org": "Universal Health Services, Inc.",
     "organization": "Universal Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5959": {
-    "enrollment": 278153,
+    "enrollment": 278551,
     "parent_org": "Aware Integrated, Inc.",
     "organization": "Aware Integrated, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5965": {
-    "enrollment": 1375,
+    "enrollment": 1346,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5969": {
-    "enrollment": 2464,
+    "enrollment": 2494,
     "parent_org": "AlohaCare",
     "organization": "AlohaCare",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5970": {
-    "enrollment": 87589,
+    "enrollment": 87839,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H5978": {
-    "enrollment": 606,
+    "enrollment": 608,
     "parent_org": "Senior LIFE Lehigh Valley, Inc.",
     "organization": "Senior LIFE Lehigh Valley, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5989": {
-    "enrollment": 15020,
+    "enrollment": 14087,
     "parent_org": "Healthfirst, Inc.",
     "organization": "Healthfirst, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5991": {
-    "enrollment": 2308,
+    "enrollment": 2320,
     "parent_org": "EmblemHealth, Inc.",
     "organization": "EmblemHealth, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5992": {
-    "enrollment": 696,
+    "enrollment": 734,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5993": {
-    "enrollment": 37,
+    "enrollment": 38,
     "parent_org": "Lawndale Christian Health Center",
     "organization": "Lawndale Christian Health Center",
     "plan_type": "HMO",
     "is_group": false
   },
   "H5995": {
-    "enrollment": 196,
+    "enrollment": 193,
     "parent_org": "ATRIO Health Plans",
     "organization": "ATRIO Health Plans",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6018": {
-    "enrollment": 7909,
+    "enrollment": 7984,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6019": {
-    "enrollment": 8456,
+    "enrollment": 8462,
     "parent_org": "Health Plan of San Mateo",
     "organization": "Health Plan of San Mateo",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6059": {
-    "enrollment": 196,
+    "enrollment": 202,
     "parent_org": "Well-Spring Services, Inc.",
     "organization": "Well-Spring Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6078": {
-    "enrollment": 19579,
+    "enrollment": 19644,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6079": {
-    "enrollment": 1225,
+    "enrollment": 1222,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6081": {
-    "enrollment": 214,
+    "enrollment": 211,
     "parent_org": "High Desert PACE, Inc.",
     "organization": "High Desert PACE, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6130": {
-    "enrollment": 686,
+    "enrollment": 743,
     "parent_org": "Fenyx Health Holdings, Inc.",
     "organization": "Fenyx Health Holdings, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6147": {
-    "enrollment": 138,
+    "enrollment": 144,
     "parent_org": "Loma Linda University Medical Center",
     "organization": "Loma Linda University Medical Center",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6154": {
-    "enrollment": 1748,
+    "enrollment": 1752,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6158": {
-    "enrollment": 4518,
+    "enrollment": 4812,
     "parent_org": "USAble Mutual Insurance Company",
     "organization": "USAble Mutual Insurance Company",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6170": {
-    "enrollment": 5837,
+    "enrollment": 6470,
     "parent_org": "Champion Health Plans-USA, LLC.",
     "organization": "Champion Health Plans-USA, LLC.",
     "plan_type": "HMO",
@@ -4361,49 +4368,49 @@
     "is_group": false
   },
   "H6200": {
-    "enrollment": 10857,
+    "enrollment": 10835,
     "parent_org": "Lumeris Group Holdings Corporation",
     "organization": "Lumeris Group Holdings Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6202": {
-    "enrollment": 6298,
+    "enrollment": 6287,
     "parent_org": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "organization": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6224": {
-    "enrollment": 207,
+    "enrollment": 216,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6231": {
-    "enrollment": 211,
+    "enrollment": 213,
     "parent_org": "Franciscan Missionaries of Our Lady Health System",
     "organization": "Franciscan Missionaries of Our Lady Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6237": {
-    "enrollment": 1811,
+    "enrollment": 1850,
     "parent_org": "Cambia Health Solutions, Inc.",
     "organization": "Cambia Health Solutions, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6248": {
-    "enrollment": 488,
+    "enrollment": 530,
     "parent_org": "Community Health Group",
     "organization": "Community Health Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6251": {
-    "enrollment": 62,
+    "enrollment": 71,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
@@ -4417,56 +4424,56 @@
     "is_group": true
   },
   "H6316": {
-    "enrollment": 3006,
+    "enrollment": 3038,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6317": {
-    "enrollment": 223,
+    "enrollment": 233,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6322": {
-    "enrollment": 2045,
+    "enrollment": 1995,
     "parent_org": "McLaren Health Care Corporation",
     "organization": "McLaren Health Care Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6341": {
-    "enrollment": 2098,
+    "enrollment": 2056,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6342": {
-    "enrollment": 122,
+    "enrollment": 120,
     "parent_org": "Baptist Health (Arkansas)",
     "organization": "Baptist Health (Arkansas)",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6345": {
-    "enrollment": 759,
+    "enrollment": 777,
     "parent_org": "UNICO Services, Inc.",
     "organization": "UNICO Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6348": {
-    "enrollment": 6082,
+    "enrollment": 5812,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6351": {
-    "enrollment": 2947,
+    "enrollment": 2957,
     "parent_org": "Liberty Healthcare Insurance",
     "organization": "Liberty Healthcare Insurance",
     "plan_type": "HMO",
@@ -4487,161 +4494,161 @@
     "is_group": false
   },
   "H6371": {
-    "enrollment": 93,
+    "enrollment": 92,
     "parent_org": "Lutheran Social Ministries of New Jersey",
     "organization": "Lutheran Social Ministries of New Jersey",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6378": {
-    "enrollment": 223,
+    "enrollment": 106,
     "parent_org": "Independence Health Group, Inc.",
     "organization": "Independence Health Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6379": {
-    "enrollment": 1104,
+    "enrollment": 1078,
     "parent_org": "Group 1001",
     "organization": "Group 1001",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6396": {
-    "enrollment": 29387,
+    "enrollment": 29582,
     "parent_org": "CareSource",
     "organization": "CareSource",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6399": {
-    "enrollment": 6904,
+    "enrollment": 7036,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6425": {
-    "enrollment": 98,
+    "enrollment": 102,
     "parent_org": "Washington Regional Medical System",
     "organization": "Washington Regional Medical System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6453": {
-    "enrollment": 35915,
+    "enrollment": 35816,
     "parent_org": "Louisiana Health Service & Indemnity Company",
     "organization": "Louisiana Health Service & Indemnity Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6474": {
-    "enrollment": 76,
+    "enrollment": 68,
     "parent_org": "Champion Health Plans-USA, LLC.",
     "organization": "Champion Health Plans-USA, LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6515": {
-    "enrollment": 9607,
+    "enrollment": 9605,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6517": {
-    "enrollment": 103,
+    "enrollment": 108,
     "parent_org": "Family Healthcare Network",
     "organization": "Family Healthcare Network",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6529": {
-    "enrollment": 2219,
+    "enrollment": 2235,
     "parent_org": "SIHO Holding, Inc.",
     "organization": "SIHO Holding, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6537": {
-    "enrollment": 188,
+    "enrollment": 195,
     "parent_org": "Tungsten Health Holdings, LLC",
     "organization": "Tungsten Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6541": {
-    "enrollment": 160,
+    "enrollment": 158,
     "parent_org": "American Health Management, Inc.",
     "organization": "American Health Management, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6545": {
-    "enrollment": 2595,
+    "enrollment": 2581,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6550": {
-    "enrollment": 2007,
+    "enrollment": 1921,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6551": {
-    "enrollment": 256,
+    "enrollment": 251,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6566": {
-    "enrollment": 978,
+    "enrollment": 1026,
     "parent_org": "Curana Health Holdings, LLC",
     "organization": "Curana Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6586": {
-    "enrollment": 7150,
+    "enrollment": 7285,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6595": {
-    "enrollment": 28149,
+    "enrollment": 28338,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6596": {
-    "enrollment": 233,
+    "enrollment": 236,
     "parent_org": "Fallon Community Health Plan, Inc.",
     "organization": "Fallon Community Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6622": {
-    "enrollment": 339165,
+    "enrollment": 338452,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6652": {
-    "enrollment": 141,
+    "enrollment": 143,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6672": {
-    "enrollment": 2110,
+    "enrollment": 1968,
     "parent_org": "Group 1001",
     "organization": "Group 1001",
     "plan_type": "HMO",
@@ -4655,84 +4662,84 @@
     "is_group": false
   },
   "H6706": {
-    "enrollment": 565,
+    "enrollment": 567,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6723": {
-    "enrollment": 60700,
+    "enrollment": 60727,
     "parent_org": "MEDICAL MUTUAL OF OHIO",
     "organization": "MEDICAL MUTUAL OF OHIO",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6743": {
-    "enrollment": 22037,
+    "enrollment": 21108,
     "parent_org": "ATRIO Health Plans",
     "organization": "ATRIO Health Plans",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6759": {
-    "enrollment": 78,
+    "enrollment": 80,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6765": {
-    "enrollment": 1235,
+    "enrollment": 1242,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6776": {
-    "enrollment": 738,
+    "enrollment": 748,
     "parent_org": "CareSource",
     "organization": "CareSource",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6787": {
-    "enrollment": 203,
+    "enrollment": 204,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6796": {
-    "enrollment": 0,
+    "enrollment": 23,
     "parent_org": "Clinicas de Salud del Pueblo, Inc.",
     "organization": "Clinicas de Salud del Pueblo, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6813": {
-    "enrollment": 2869,
+    "enrollment": 2860,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6815": {
-    "enrollment": 12843,
+    "enrollment": 12641,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6824": {
-    "enrollment": 22704,
+    "enrollment": 22471,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6832": {
-    "enrollment": 1281,
+    "enrollment": 1339,
     "parent_org": "Curana Health Holdings, LLC",
     "organization": "Curana Health Holdings, LLC",
     "plan_type": "HMO",
@@ -4746,56 +4753,56 @@
     "is_group": false
   },
   "H6847": {
-    "enrollment": 2000,
+    "enrollment": 2028,
     "parent_org": "Mass General Brigham Incorporated",
     "organization": "Mass General Brigham Incorporated",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6851": {
-    "enrollment": 4236,
+    "enrollment": 4262,
     "parent_org": "BMC Health System, Inc.",
     "organization": "BMC Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6852": {
-    "enrollment": 6491,
+    "enrollment": 6801,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6868": {
-    "enrollment": 90,
+    "enrollment": 94,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6874": {
-    "enrollment": 6090,
+    "enrollment": 6038,
     "parent_org": "Aspirus, Inc.",
     "organization": "Aspirus, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6876": {
-    "enrollment": 6026,
+    "enrollment": 6070,
     "parent_org": "Zing Health Consolidator, Inc",
     "organization": "Zing Health Consolidator, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6887": {
-    "enrollment": 285,
+    "enrollment": 286,
     "parent_org": "Inspira Health Network, Inc.",
     "organization": "Inspira Health Network, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6891": {
-    "enrollment": 496,
+    "enrollment": 480,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
@@ -4809,14 +4816,14 @@
     "is_group": true
   },
   "H6910": {
-    "enrollment": 21865,
+    "enrollment": 21917,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H6941": {
-    "enrollment": 259,
+    "enrollment": 265,
     "parent_org": "LIFE Senior Services, Inc.",
     "organization": "LIFE Senior Services, Inc.",
     "plan_type": "HMO",
@@ -4837,168 +4844,168 @@
     "is_group": false
   },
   "H6971": {
-    "enrollment": 15923,
+    "enrollment": 15002,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6988": {
-    "enrollment": 6098,
+    "enrollment": 6703,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H6994": {
-    "enrollment": 1835,
+    "enrollment": 1840,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7003": {
-    "enrollment": 162,
+    "enrollment": 161,
     "parent_org": "Immanuel",
     "organization": "Immanuel",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7006": {
-    "enrollment": 10540,
+    "enrollment": 10490,
     "parent_org": "ATRIO Health Plans",
     "organization": "ATRIO Health Plans",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7020": {
-    "enrollment": 14601,
+    "enrollment": 15056,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7027": {
-    "enrollment": 32,
+    "enrollment": 33,
     "parent_org": "Esperanza Health Centers",
     "organization": "Esperanza Health Centers",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7028": {
-    "enrollment": 24894,
+    "enrollment": 26787,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7059": {
-    "enrollment": 14,
+    "enrollment": 16,
     "parent_org": "Empath Health, Inc.",
     "organization": "Empath Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7063": {
-    "enrollment": 10046,
+    "enrollment": 10037,
     "parent_org": "Blue Cross Blue Shield of Kansas",
     "organization": "Blue Cross Blue Shield of Kansas",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7074": {
-    "enrollment": 755,
+    "enrollment": 789,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7093": {
-    "enrollment": 10028,
+    "enrollment": 9929,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7114": {
-    "enrollment": 256,
+    "enrollment": 255,
     "parent_org": "Valir PACE, LLC.",
     "organization": "Valir PACE, LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7115": {
-    "enrollment": 14552,
+    "enrollment": 14618,
     "parent_org": "Memorial Hermann Health System",
     "organization": "Memorial Hermann Health System",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7123": {
-    "enrollment": 1454,
+    "enrollment": 1451,
     "parent_org": "UPMC Health System",
     "organization": "UPMC Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7147": {
-    "enrollment": 8475,
+    "enrollment": 8550,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7149": {
-    "enrollment": 8534,
+    "enrollment": 8823,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7151": {
-    "enrollment": 7680,
+    "enrollment": 7848,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7195": {
-    "enrollment": 183,
+    "enrollment": 185,
     "parent_org": "Northland Healthcare Alliance",
     "organization": "Northland Healthcare Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7199": {
-    "enrollment": 2594,
+    "enrollment": 2596,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7220": {
-    "enrollment": 11132,
+    "enrollment": 10980,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7233": {
-    "enrollment": 29,
+    "enrollment": 31,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7239": {
-    "enrollment": 2499,
+    "enrollment": 2562,
     "parent_org": "Universal Health Services, Inc.",
     "organization": "Universal Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7262": {
-    "enrollment": 320,
+    "enrollment": 319,
     "parent_org": "TRU Community Care",
     "organization": "TRU Community Care",
     "plan_type": "HMO",
@@ -5012,56 +5019,56 @@
     "is_group": false
   },
   "H7284": {
-    "enrollment": 12132,
+    "enrollment": 11831,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7296": {
-    "enrollment": 50,
+    "enrollment": 51,
     "parent_org": "Hospice of Metro Denver, Inc",
     "organization": "Hospice of Metro Denver, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7301": {
-    "enrollment": 97202,
+    "enrollment": 97265,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7323": {
-    "enrollment": 2059,
+    "enrollment": 2042,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7326": {
-    "enrollment": 13665,
+    "enrollment": 13506,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7355": {
-    "enrollment": 7970,
+    "enrollment": 8250,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7366": {
-    "enrollment": 80,
+    "enrollment": 82,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7379": {
-    "enrollment": 43908,
+    "enrollment": 44402,
     "parent_org": "CareFirst, Inc.",
     "organization": "CareFirst, Inc.",
     "plan_type": "HMO",
@@ -5075,49 +5082,49 @@
     "is_group": true
   },
   "H7397": {
-    "enrollment": 3955,
+    "enrollment": 4003,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7435": {
-    "enrollment": 7144,
+    "enrollment": 7050,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7464": {
-    "enrollment": 17027,
+    "enrollment": 16924,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7469": {
-    "enrollment": 81,
+    "enrollment": 82,
     "parent_org": "Community Hospice of Northeast Florida, Inc.",
     "organization": "Community Hospice of Northeast Florida, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7471": {
-    "enrollment": 17522,
+    "enrollment": 18120,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7501": {
-    "enrollment": 261,
+    "enrollment": 262,
     "parent_org": "Orange County Health Authority",
     "organization": "Orange County Health Authority",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7511": {
-    "enrollment": 396,
+    "enrollment": 410,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
@@ -5131,7 +5138,7 @@
     "is_group": true
   },
   "H7518": {
-    "enrollment": 3100,
+    "enrollment": 3031,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
@@ -5145,42 +5152,42 @@
     "is_group": true
   },
   "H7524": {
-    "enrollment": 1923,
+    "enrollment": 1918,
     "parent_org": "Lifetime Healthcare, Inc.",
     "organization": "Lifetime Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7557": {
-    "enrollment": 1340,
+    "enrollment": 1335,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7598": {
-    "enrollment": 1064,
+    "enrollment": 1111,
     "parent_org": "Group Health Cooperative of Eau Claire",
     "organization": "Group Health Cooperative of Eau Claire",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7605": {
-    "enrollment": 2133,
+    "enrollment": 2092,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7607": {
-    "enrollment": 47691,
+    "enrollment": 48990,
     "parent_org": "Clever Care Health Plan, Inc.",
     "organization": "Clever Care Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7617": {
-    "enrollment": 1094442,
+    "enrollment": 1129000,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
@@ -5194,119 +5201,119 @@
     "is_group": false
   },
   "H7620": {
-    "enrollment": 307,
+    "enrollment": 370,
     "parent_org": "SANTA BARBARA SAN LUIS OBISPO REGIONAL HEALTH AUTH",
     "organization": "SANTA BARBARA SAN LUIS OBISPO REGIONAL HEALTH AUTH",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7635": {
-    "enrollment": 11272,
+    "enrollment": 11223,
     "parent_org": "NEIGHBORHOOD HEALTH PLAN OF RHODE ISLAND",
     "organization": "NEIGHBORHOOD HEALTH PLAN OF RHODE ISLAND",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7656": {
-    "enrollment": 92,
+    "enrollment": 93,
     "parent_org": "Valley PACE, LLC",
     "organization": "Valley PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7660": {
-    "enrollment": 369,
+    "enrollment": 368,
     "parent_org": "Lutheran SeniorLife",
     "organization": "Lutheran SeniorLife",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7670": {
-    "enrollment": 2760,
+    "enrollment": 2799,
     "parent_org": "Central Mass Health Holding LLC",
     "organization": "Central Mass Health Holding LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7678": {
-    "enrollment": 2414,
+    "enrollment": 2456,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7680": {
-    "enrollment": 22877,
+    "enrollment": 23333,
     "parent_org": "Universal Health Services, Inc.",
     "organization": "Universal Health Services, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7710": {
-    "enrollment": 4229,
+    "enrollment": 4297,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7725": {
-    "enrollment": 34,
+    "enrollment": 33,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7766": {
-    "enrollment": 1267,
+    "enrollment": 1315,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7777": {
-    "enrollment": 30,
+    "enrollment": 37,
     "parent_org": "TriHealth, Inc.",
     "organization": "TriHealth, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7779": {
-    "enrollment": 237,
+    "enrollment": 252,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7787": {
-    "enrollment": 15772,
+    "enrollment": 15692,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7831": {
-    "enrollment": 89,
+    "enrollment": 90,
     "parent_org": "Midwest Christian Villages, Inc.",
     "organization": "Midwest Christian Villages, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7849": {
-    "enrollment": 28676,
+    "enrollment": 28270,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H7855": {
-    "enrollment": 332,
+    "enrollment": 335,
     "parent_org": "Los Angeles Jewish Home for the Aging",
     "organization": "Los Angeles Jewish Home for the Aging",
     "plan_type": "HMO",
     "is_group": false
   },
   "H7917": {
-    "enrollment": 185947,
+    "enrollment": 186060,
     "parent_org": "BlueCross BlueShield of Tennessee",
     "organization": "BlueCross BlueShield of Tennessee",
     "plan_type": "HMO",
@@ -5320,21 +5327,21 @@
     "is_group": false
   },
   "H7993": {
-    "enrollment": 47518,
+    "enrollment": 49109,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8003": {
-    "enrollment": 47619,
+    "enrollment": 48144,
     "parent_org": "BlueCross BlueShield of South Carolina (BCBSSC)",
     "organization": "BlueCross BlueShield of South Carolina (BCBSSC)",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8010": {
-    "enrollment": 3676,
+    "enrollment": 3742,
     "parent_org": "Clover Health Holdings, Inc.",
     "organization": "Clover Health Holdings, Inc.",
     "plan_type": "HMO",
@@ -5348,7 +5355,7 @@
     "is_group": false
   },
   "H8051": {
-    "enrollment": 606,
+    "enrollment": 767,
     "parent_org": "SAN FRANCISCO HEALTH AUTHORITY",
     "organization": "SAN FRANCISCO HEALTH AUTHORITY",
     "plan_type": "HMO",
@@ -5362,14 +5369,14 @@
     "is_group": false
   },
   "H8082": {
-    "enrollment": 1201,
+    "enrollment": 1225,
     "parent_org": "WelbeHealth LLC.",
     "organization": "WelbeHealth LLC.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8093": {
-    "enrollment": 1631,
+    "enrollment": 1645,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
@@ -5383,14 +5390,14 @@
     "is_group": true
   },
   "H8096": {
-    "enrollment": 375,
+    "enrollment": 381,
     "parent_org": "Centra Health, Inc.",
     "organization": "Centra Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8099": {
-    "enrollment": 23,
+    "enrollment": 24,
     "parent_org": "Volunteers of America National Services",
     "organization": "Volunteers of America National Services",
     "plan_type": "HMO",
@@ -5404,70 +5411,70 @@
     "is_group": true
   },
   "H8133": {
-    "enrollment": 2667,
+    "enrollment": 2588,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8142": {
-    "enrollment": 37754,
+    "enrollment": 37951,
     "parent_org": "Baylor Scott & White Health",
     "organization": "Baylor Scott & White Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8145": {
-    "enrollment": 28021,
+    "enrollment": 27890,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8166": {
-    "enrollment": 3926,
+    "enrollment": 3941,
     "parent_org": "Highmark Health",
     "organization": "Highmark Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8171": {
-    "enrollment": 0,
+    "enrollment": 11,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8173": {
-    "enrollment": 10639,
+    "enrollment": 10957,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8176": {
-    "enrollment": 3182,
+    "enrollment": 3175,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8181": {
-    "enrollment": 21515,
+    "enrollment": 21473,
     "parent_org": "Blue Cross Blue Shield of Nebraska",
     "organization": "Blue Cross Blue Shield of Nebraska",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8189": {
-    "enrollment": 13060,
+    "enrollment": 12953,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8211": {
-    "enrollment": 16824,
+    "enrollment": 16758,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
@@ -5488,112 +5495,112 @@
     "is_group": false
   },
   "H8298": {
-    "enrollment": 26154,
+    "enrollment": 26511,
     "parent_org": "Horizon Mutual Holdings, Inc",
     "organization": "Horizon Mutual Holdings, Inc",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8320": {
-    "enrollment": 3222,
+    "enrollment": 3292,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8330": {
-    "enrollment": 15410,
+    "enrollment": 15511,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8332": {
-    "enrollment": 203,
+    "enrollment": 200,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8379": {
-    "enrollment": 8749,
+    "enrollment": 8707,
     "parent_org": "Corewell Health",
     "organization": "Corewell Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8385": {
-    "enrollment": 8802,
+    "enrollment": 8817,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8390": {
-    "enrollment": 551,
+    "enrollment": 594,
     "parent_org": "CareSource",
     "organization": "CareSource",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8421": {
-    "enrollment": 28,
+    "enrollment": 35,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8424": {
-    "enrollment": 330,
+    "enrollment": 345,
     "parent_org": "Iowa Health System",
     "organization": "Iowa Health System",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8432": {
-    "enrollment": 44083,
+    "enrollment": 44008,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8457": {
-    "enrollment": 660,
+    "enrollment": 661,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8481": {
-    "enrollment": 3668,
+    "enrollment": 3720,
     "parent_org": "Hawaii Medical Service Association",
     "organization": "Hawaii Medical Service Association",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8492": {
-    "enrollment": 632,
+    "enrollment": 630,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8547": {
-    "enrollment": 1556,
+    "enrollment": 1549,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8552": {
-    "enrollment": 1058,
+    "enrollment": 1070,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8554": {
-    "enrollment": 720,
+    "enrollment": 721,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
@@ -5607,49 +5614,49 @@
     "is_group": false
   },
   "H8578": {
-    "enrollment": 9728,
+    "enrollment": 9763,
     "parent_org": "Baystate Health, Inc.",
     "organization": "Baystate Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8597": {
-    "enrollment": 14800,
+    "enrollment": 14557,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8604": {
-    "enrollment": 6238,
+    "enrollment": 6297,
     "parent_org": "The Health Plan of West Virginia, Inc.",
     "organization": "The Health Plan of West Virginia, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8614": {
-    "enrollment": 63,
+    "enrollment": 67,
     "parent_org": "Milford Wellness Village PACE, LLC",
     "organization": "Milford Wellness Village PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8634": {
-    "enrollment": 24869,
+    "enrollment": 24915,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8649": {
-    "enrollment": 1363,
+    "enrollment": 1401,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8655": {
-    "enrollment": 546,
+    "enrollment": 543,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
@@ -5663,357 +5670,364 @@
     "is_group": true
   },
   "H8764": {
-    "enrollment": 8315,
+    "enrollment": 8337,
     "parent_org": "Montage Health",
     "organization": "Montage Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8768": {
-    "enrollment": 309806,
+    "enrollment": 305976,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8769": {
-    "enrollment": 228,
+    "enrollment": 233,
     "parent_org": "Ascension Health Alliance",
     "organization": "Ascension Health Alliance",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8777": {
-    "enrollment": 150,
+    "enrollment": 153,
     "parent_org": "Health Association of Niagara County, Incorp.",
     "organization": "Health Association of Niagara County, Incorp.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8794": {
-    "enrollment": 140393,
+    "enrollment": 141830,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8797": {
-    "enrollment": 1356,
+    "enrollment": 1354,
     "parent_org": "Perennial Consortium, LLC",
     "organization": "Perennial Consortium, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8800": {
-    "enrollment": 115,
+    "enrollment": 116,
     "parent_org": "Community Care of Western New York, Inc.",
     "organization": "Community Care of Western New York, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8811": {
-    "enrollment": 69,
+    "enrollment": 76,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8832": {
-    "enrollment": 4859,
+    "enrollment": 4885,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8845": {
-    "enrollment": 1357,
+    "enrollment": 1376,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8849": {
-    "enrollment": 52813,
+    "enrollment": 53893,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8854": {
-    "enrollment": 8556,
+    "enrollment": 8754,
     "parent_org": "CareFirst, Inc.",
     "organization": "CareFirst, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8879": {
-    "enrollment": 272,
+    "enrollment": 263,
     "parent_org": "Singh Holdings LLC",
     "organization": "Singh Holdings LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8889": {
-    "enrollment": 110634,
+    "enrollment": 110898,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8894": {
-    "enrollment": 38555,
+    "enrollment": 38387,
     "parent_org": "INLAND EMPIRE HEALTH PLAN",
     "organization": "INLAND EMPIRE HEALTH PLAN",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8902": {
-    "enrollment": 3584,
+    "enrollment": 3730,
     "parent_org": "SCAN Group",
     "organization": "SCAN Group",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8908": {
-    "enrollment": 22191,
+    "enrollment": 22053,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H8917": {
-    "enrollment": 4574,
+    "enrollment": 4670,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8928": {
-    "enrollment": 9968,
+    "enrollment": 10029,
     "parent_org": "Fallon Community Health Plan, Inc.",
     "organization": "Fallon Community Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8947": {
-    "enrollment": 12145,
+    "enrollment": 12242,
     "parent_org": "West Virginia United Health System, Inc.",
     "organization": "West Virginia United Health System, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8967": {
-    "enrollment": 287,
+    "enrollment": 281,
     "parent_org": "Sanford Health",
     "organization": "Sanford Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8982": {
-    "enrollment": 126,
+    "enrollment": 141,
     "parent_org": "SFH PACE Holdings LLC",
     "organization": "SFH PACE Holdings LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H8992": {
-    "enrollment": 32,
+    "enrollment": 28,
     "parent_org": "Swope Health Services",
     "organization": "Swope Health Services",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9001": {
-    "enrollment": 11731,
+    "enrollment": 11689,
     "parent_org": "Fallon Community Health Plan, Inc.",
     "organization": "Fallon Community Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9003": {
-    "enrollment": 109031,
+    "enrollment": 109218,
     "parent_org": "Kaiser Foundation Health Plan, Inc.",
     "organization": "Kaiser Foundation Health Plan, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9042": {
-    "enrollment": 8186,
+    "enrollment": 8261,
     "parent_org": "SIHO Holding, Inc.",
     "organization": "SIHO Holding, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9047": {
-    "enrollment": 64280,
+    "enrollment": 64271,
     "parent_org": "Providence St Joseph Health",
     "organization": "Providence St Joseph Health",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9052": {
-    "enrollment": 126,
+    "enrollment": 131,
     "parent_org": "Region VII Area Agency on Aging, Inc.",
     "organization": "Region VII Area Agency on Aging, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9065": {
-    "enrollment": 15025,
+    "enrollment": 15007,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9066": {
-    "enrollment": 573,
+    "enrollment": 584,
     "parent_org": "VISITING NURSE ASSOCIATION OF CENTRAL NEW YORK",
     "organization": "VISITING NURSE ASSOCIATION OF CENTRAL NEW YORK",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9068": {
-    "enrollment": 189,
+    "enrollment": 191,
     "parent_org": "Asbury Communities, Inc.",
     "organization": "Asbury Communities, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9096": {
-    "enrollment": 11462,
+    "enrollment": 11460,
     "parent_org": "Medica Holding Company",
     "organization": "Medica Holding Company",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9147": {
-    "enrollment": 2719,
+    "enrollment": 2826,
     "parent_org": "CuraCor Solutions Corp.",
     "organization": "CuraCor Solutions Corp.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9153": {
-    "enrollment": 1563,
+    "enrollment": 1566,
     "parent_org": "SNP Holdings, LLC",
     "organization": "SNP Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9179": {
-    "enrollment": 10684,
+    "enrollment": 10762,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9185": {
-    "enrollment": 198,
+    "enrollment": 199,
     "parent_org": "A&D Charitable Foundation, Inc.",
     "organization": "A&D Charitable Foundation, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9191": {
-    "enrollment": 1335,
+    "enrollment": 1338,
     "parent_org": "Rifkin Managed Care Holding, LLC",
     "organization": "Rifkin Managed Care Holding, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9207": {
-    "enrollment": 25036,
+    "enrollment": 25337,
     "parent_org": "Thomas Jefferson University",
     "organization": "Thomas Jefferson University",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9219": {
-    "enrollment": 152,
+    "enrollment": 151,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9231": {
-    "enrollment": 6677,
+    "enrollment": 6845,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9252": {
-    "enrollment": 129,
+    "enrollment": 133,
     "parent_org": "Mount Sinai Medical Center of Florida, Inc.",
     "organization": "Mount Sinai Medical Center of Florida, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9266": {
-    "enrollment": 246,
+    "enrollment": 248,
     "parent_org": "PIEDMONT HEALTH SERVICES, INC.",
     "organization": "PIEDMONT HEALTH SERVICES, INC.",
     "plan_type": "HMO",
     "is_group": false
   },
+  "H9289": {
+    "enrollment": 0,
+    "parent_org": "Center for Family Health and Education",
+    "organization": "Center for Family Health and Education",
+    "plan_type": "HMO",
+    "is_group": false
+  },
   "H9306": {
-    "enrollment": 13134,
+    "enrollment": 13337,
     "parent_org": "LifeBridge Health, Inc.",
     "organization": "LifeBridge Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9314": {
-    "enrollment": 17137,
+    "enrollment": 17266,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9317": {
-    "enrollment": 57,
+    "enrollment": 70,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9323": {
-    "enrollment": 398,
+    "enrollment": 401,
     "parent_org": "BoldAge PACE, LLC",
     "organization": "BoldAge PACE, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9326": {
-    "enrollment": 6494,
+    "enrollment": 6508,
     "parent_org": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "organization": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9360": {
-    "enrollment": 75,
+    "enrollment": 83,
     "parent_org": "CHINATOWN SERVICE CENTER",
     "organization": "CHINATOWN SERVICE CENTER",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9364": {
-    "enrollment": 15098,
+    "enrollment": 15020,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9387": {
-    "enrollment": 663,
+    "enrollment": 610,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9411": {
-    "enrollment": 60,
+    "enrollment": 59,
     "parent_org": "1818 WESTERN LLC",
     "organization": "1818 WESTERN LLC",
     "plan_type": "HMO",
@@ -6027,21 +6041,21 @@
     "is_group": true
   },
   "H9431": {
-    "enrollment": 610,
+    "enrollment": 609,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9438": {
-    "enrollment": 104,
+    "enrollment": 103,
     "parent_org": "Bluestem Communities, Inc.",
     "organization": "Bluestem Communities, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9460": {
-    "enrollment": 1451,
+    "enrollment": 1464,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
@@ -6055,7 +6069,7 @@
     "is_group": false
   },
   "H9485": {
-    "enrollment": 17180,
+    "enrollment": 17486,
     "parent_org": "Mass General Brigham Incorporated",
     "organization": "Mass General Brigham Incorporated",
     "plan_type": "HMO",
@@ -6069,7 +6083,7 @@
     "is_group": true
   },
   "H9525": {
-    "enrollment": 93777,
+    "enrollment": 93115,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "HMO",
@@ -6083,35 +6097,35 @@
     "is_group": false
   },
   "H9572": {
-    "enrollment": 550225,
+    "enrollment": 550248,
     "parent_org": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "organization": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9589": {
-    "enrollment": 292,
+    "enrollment": 276,
     "parent_org": "Group 1001",
     "organization": "Group 1001",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9590": {
-    "enrollment": 1058,
+    "enrollment": 1066,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9592": {
-    "enrollment": 1466,
+    "enrollment": 1477,
     "parent_org": "Innovative Integrated Health, Inc.",
     "organization": "Innovative Integrated Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9615": {
-    "enrollment": 31224,
+    "enrollment": 31376,
     "parent_org": "MVP Health Care, Inc.",
     "organization": "MVP Health Care, Inc.",
     "plan_type": "HMO",
@@ -6125,98 +6139,98 @@
     "is_group": false
   },
   "H9623": {
-    "enrollment": 504,
+    "enrollment": 548,
     "parent_org": "Ventura County Medi-Cal Managed Care Commission",
     "organization": "Ventura County Medi-Cal Managed Care Commission",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9630": {
-    "enrollment": 21107,
+    "enrollment": 20814,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9649": {
-    "enrollment": 212,
+    "enrollment": 218,
     "parent_org": "Hopewest",
     "organization": "Hopewest",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9678": {
-    "enrollment": 654,
+    "enrollment": 641,
     "parent_org": "Healthfirst, Inc.",
     "organization": "Healthfirst, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9686": {
-    "enrollment": 5683,
+    "enrollment": 5934,
     "parent_org": "Alignment Healthcare USA, LLC",
     "organization": "Alignment Healthcare USA, LLC",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9690": {
-    "enrollment": 456,
+    "enrollment": 458,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9699": {
-    "enrollment": 7897,
+    "enrollment": 7913,
     "parent_org": "USAble Mutual Insurance Company",
     "organization": "USAble Mutual Insurance Company",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9700": {
-    "enrollment": 19398,
+    "enrollment": 19750,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9706": {
-    "enrollment": 5312,
+    "enrollment": 5328,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9725": {
-    "enrollment": 30789,
+    "enrollment": 31219,
     "parent_org": "Health Care Service Corporation",
     "organization": "Health Care Service Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9730": {
-    "enrollment": 35903,
+    "enrollment": 35533,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9771": {
-    "enrollment": 25224,
+    "enrollment": 25002,
     "parent_org": "CVS Health Corporation",
     "organization": "CVS Health Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9802": {
-    "enrollment": 2299,
+    "enrollment": 2319,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9808": {
-    "enrollment": 18775,
+    "enrollment": 18790,
     "parent_org": "Risant Health, Inc.",
     "organization": "Risant Health, Inc.",
     "plan_type": "HMO",
@@ -6230,28 +6244,28 @@
     "is_group": true
   },
   "H9826": {
-    "enrollment": 1003,
+    "enrollment": 1022,
     "parent_org": "Harris County Hospital District",
     "organization": "Harris County Hospital District",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9827": {
-    "enrollment": 2554,
+    "enrollment": 2550,
     "parent_org": "Trinity Health Corporation",
     "organization": "Trinity Health Corporation",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9830": {
-    "enrollment": 478,
+    "enrollment": 477,
     "parent_org": "Total Community Options, Inc.",
     "organization": "Total Community Options, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9834": {
-    "enrollment": 2407,
+    "enrollment": 2408,
     "parent_org": "University of Wisconsin Hospitals and Clincs Autho",
     "organization": "University of Wisconsin Hospitals and Clincs Autho",
     "plan_type": "HMO",
@@ -6265,119 +6279,119 @@
     "is_group": false
   },
   "H9884": {
-    "enrollment": 3677,
+    "enrollment": 3860,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9888": {
-    "enrollment": 14189,
+    "enrollment": 14620,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9904": {
-    "enrollment": 4594,
+    "enrollment": 4675,
     "parent_org": "Central Mass Health Holding LLC",
     "organization": "Central Mass Health Holding LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9907": {
-    "enrollment": 1984,
+    "enrollment": 1993,
     "parent_org": "Point32Health, Inc.",
     "organization": "Point32Health, Inc.",
     "plan_type": "HMO",
     "is_group": true
   },
   "H9909": {
-    "enrollment": 716,
+    "enrollment": 710,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9916": {
-    "enrollment": 2142,
+    "enrollment": 2110,
     "parent_org": "Centene Corporation",
     "organization": "Centene Corporation",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9917": {
-    "enrollment": 133,
+    "enrollment": 181,
     "parent_org": "Curana Health Holdings, LLC",
     "organization": "Curana Health Holdings, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9942": {
-    "enrollment": 1138,
+    "enrollment": 1147,
     "parent_org": "Longevity Health Founders, LLC",
     "organization": "Longevity Health Founders, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9955": {
-    "enrollment": 13532,
+    "enrollment": 13668,
     "parent_org": "Molina Healthcare, Inc.",
     "organization": "Molina Healthcare, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9968": {
-    "enrollment": 466,
+    "enrollment": 479,
     "parent_org": "Mitchell Family Office",
     "organization": "Mitchell Family Office",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9977": {
-    "enrollment": 1793,
+    "enrollment": 1901,
     "parent_org": "Devoted Health, Inc.",
     "organization": "Devoted Health, Inc.",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9986": {
-    "enrollment": 1364,
+    "enrollment": 1322,
     "parent_org": "Independent Living Systems, LLC",
     "organization": "Independent Living Systems, LLC",
     "plan_type": "HMO",
     "is_group": false
   },
   "H9998": {
-    "enrollment": 136,
+    "enrollment": 137,
     "parent_org": "Lubbock Regional Mental Health",
     "organization": "Lubbock Regional Mental Health",
     "plan_type": "HMO",
     "is_group": false
   },
   "R0110": {
-    "enrollment": 31887,
+    "enrollment": 31425,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
     "is_group": true
   },
   "R0759": {
-    "enrollment": 20755,
+    "enrollment": 20470,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "PPO",
     "is_group": false
   },
   "R1532": {
-    "enrollment": 2860,
+    "enrollment": 2807,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
     "is_group": true
   },
   "R2604": {
-    "enrollment": 4551,
+    "enrollment": 4537,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "PPO",
@@ -6391,14 +6405,14 @@
     "is_group": true
   },
   "R3444": {
-    "enrollment": 3168,
+    "enrollment": 3164,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "PPO",
     "is_group": false
   },
   "R4182": {
-    "enrollment": 10557,
+    "enrollment": 10484,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
@@ -6412,21 +6426,21 @@
     "is_group": true
   },
   "R5361": {
-    "enrollment": 4578,
+    "enrollment": 4552,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
     "is_group": true
   },
   "R5826": {
-    "enrollment": 4154,
+    "enrollment": 4146,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
     "is_group": true
   },
   "R5941": {
-    "enrollment": 13145,
+    "enrollment": 13008,
     "parent_org": "Elevance Health, Inc.",
     "organization": "Elevance Health, Inc.",
     "plan_type": "PPO",
@@ -6440,14 +6454,14 @@
     "is_group": false
   },
   "R6801": {
-    "enrollment": 39535,
+    "enrollment": 38557,
     "parent_org": "UnitedHealth Group, Inc.",
     "organization": "UnitedHealth Group, Inc.",
     "plan_type": "PPO",
     "is_group": false
   },
   "R7220": {
-    "enrollment": 2996,
+    "enrollment": 2974,
     "parent_org": "Humana Inc.",
     "organization": "Humana Inc.",
     "plan_type": "PPO",
